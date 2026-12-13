@@ -3,43 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>🇮🇹 로마 · 나폴리 6박 7일 가족 여행 가이드</title>
-  
-  <!-- Google Fonts: Playfair Display & Noto Sans KR -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
-
+  <title>로마·나폴리 6박 7일 가족 여행 가이드 (2026.12.19~12.25)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <style>
-    /* ==========================================================================
-       1. DESIGN TOKENS & VARIABLES (Warm Editorial Italian Travel Guide)
-       ========================================================================== */
     :root {
       --bg-ivory: #FAF8F5;
-      --bg-ivory-alt: #F3EFEA;
-      --card-white: #FFFFFF;
-      --accent-terracotta: #8B2635;
-      --accent-terracotta-light: #FDF3F4;
-      --accent-terracotta-hover: #6E1D29;
-      --accent-olive: #3D5A45;
-      --accent-olive-light: #EFF5F0;
-      --accent-gold: #C59B27;
-      --accent-gold-light: #FCF7E8;
-      --border-soft: #E8E2D9;
-      --text-primary: #231F20;
-      --text-secondary: #57504D;
-      --text-muted: #847B77;
-      --shadow-sm: 0 2px 8px rgba(35, 31, 32, 0.04);
-      --shadow-md: 0 6px 18px rgba(35, 31, 32, 0.07);
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 22px;
-      --radius-pill: 9999px;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F3EFEA;
+      --terracotta: #8B2635;
+      --terracotta-light: #F9EBEE;
+      --olive: #3D5A45;
+      --olive-light: #EBF1EC;
+      --gold: #C59B27;
+      --gold-light: #FCF7E8;
+      --text-main: #22201E;
+      --text-muted: #5C5752;
+      --text-light: #8A827A;
+      --border: #E6E0D8;
+      --shadow-sm: 0 2px 8px rgba(34, 32, 30, 0.05);
+      --shadow-md: 0 6px 18px rgba(34, 32, 30, 0.08);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
     }
 
-    /* ==========================================================================
-       2. RESET & BASE TYPOGRAPHY
-       ========================================================================== */
     * {
       box-sizing: border-box;
       margin: 0;
@@ -47,1922 +36,1467 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-    }
-
     body {
       font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-ivory);
-      color: var(--text-primary);
-      line-height: 1.65;
-      font-size: 15.5px;
-      overflow-x: hidden;
-      padding-bottom: 64px;
+      color: var(--text-main);
+      line-height: 1.55;
+      padding-bottom: 48px;
     }
 
-    .font-serif-en {
-      font-family: 'Playfair Display', Georgia, serif;
-    }
-
-    /* ==========================================================================
-       3. STICKY HEADER & HORIZONTAL NAVIGATION
-       ========================================================================== */
-    .sticky-top-wrapper {
+    /* Sticky Header */
+    .top-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(250, 248, 245, 0.96);
+      background: rgba(250, 248, 245, 0.96);
       backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-soft);
-      box-shadow: 0 2px 12px rgba(35, 31, 32, 0.04);
+      border-bottom: 1px solid var(--border);
     }
 
-    .app-header {
-      max-width: 820px;
+    .header-inner {
+      max-width: 780px;
       margin: 0 auto;
-      padding: 14px 16px 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
+      padding: 12px 16px 8px;
     }
 
-    .header-top-row {
+    .title-row {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-start;
       gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .brand-block {
-      flex: 1;
-      min-width: 230px;
-    }
-
-    .eyebrow-tag {
-      font-family: 'Playfair Display', serif;
-      font-size: 11px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent-terracotta);
-      font-weight: 700;
-      display: block;
-      margin-bottom: 2px;
-    }
-
-    .app-title {
-      font-size: 1.22rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      letter-spacing: -0.02em;
-      line-height: 1.3;
-    }
-
-    .app-subtitle {
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-      margin-top: 2px;
-      font-weight: 500;
-    }
-
-    .hotel-pill-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background-color: var(--card-white);
-      border: 1.5px solid var(--accent-terracotta);
-      color: var(--accent-terracotta);
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      box-shadow: var(--shadow-sm);
-      white-space: nowrap;
-      min-height: 36px;
-    }
-
-    .hotel-pill-btn:hover, .hotel-pill-btn:active {
-      background-color: var(--accent-terracotta);
-      color: #FFFFFF;
-    }
-
-    /* Horizontal Scrollable Navigation */
-    .nav-bar-container {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 6px 16px 12px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none; /* Firefox */
-      -ms-overflow-style: none; /* IE/Edge */
-    }
-
-    .nav-bar-container::-webkit-scrollbar {
-      display: none;
-    }
-
-    .nav-group {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-
-    .nav-divider {
-      width: 1.5px;
-      height: 22px;
-      background-color: var(--border-soft);
-      margin: 0 4px;
-      flex-shrink: 0;
-    }
-
-    /* Day Tab Buttons */
-    .tab-btn-day {
-      padding: 8px 13px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-soft);
-      background-color: var(--card-white);
-      color: var(--text-secondary);
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.18s ease;
-      min-height: 38px;
-    }
-
-    .tab-btn-day:hover {
-      border-color: var(--accent-terracotta);
-      color: var(--accent-terracotta);
-    }
-
-    .tab-btn-day.active {
-      background-color: var(--accent-terracotta);
-      border-color: var(--accent-terracotta);
-      color: #FFFFFF;
-      box-shadow: 0 3px 10px rgba(139, 38, 53, 0.24);
-    }
-
-    /* Helper / Info Pill Buttons (Distinct Style) */
-    .tab-btn-info {
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      border: 1.5px solid var(--accent-olive);
-      background-color: var(--accent-olive-light);
-      color: var(--accent-olive);
-      font-size: 0.84rem;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.18s ease;
-      min-height: 38px;
-    }
-
-    .tab-btn-info:hover {
-      background-color: #E2ECE4;
-    }
-
-    .tab-btn-info.active {
-      background-color: var(--accent-olive);
-      color: #FFFFFF;
-      box-shadow: 0 3px 10px rgba(61, 90, 69, 0.25);
-    }
-
-    /* ==========================================================================
-       4. MAIN CONTAINER & VIEW TRANSITIONS
-       ========================================================================== */
-    .main-container {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 18px 16px 32px;
-      animation: fadeIn 0.28s ease-out;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ==========================================================================
-       5. DAY HEADER & ITINERARY TIMELINE CARDS
-       ========================================================================== */
-    .day-section {
-      margin-bottom: 34px;
-    }
-
-    .day-header-card {
-      background: linear-gradient(135deg, #FFFFFF 0%, #FDFBF7 100%);
-      border: 1px solid var(--border-soft);
-      border-left: 5px solid var(--accent-terracotta);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 14px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .day-header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .day-date-badge {
-      font-family: 'Playfair Display', 'Noto Sans KR', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--accent-terracotta);
-    }
-
-    .intensity-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background-color: var(--bg-ivory-alt);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-soft);
-    }
-
-    .day-theme-title {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    /* Slot Cards */
-    .slot-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .slot-card {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .slot-card:hover {
-      box-shadow: var(--shadow-md);
-    }
-
-    .slot-meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
       margin-bottom: 10px;
     }
 
-    .badge-time {
-      background-color: var(--text-primary);
-      color: #FFFFFF;
-      font-size: 0.78rem;
+    .brand-title {
+      font-family: 'Playfair Display', 'Noto Sans KR', serif;
+      font-size: 1.18rem;
       font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-      letter-spacing: -0.01em;
+      color: var(--terracotta);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
     }
 
-    .badge-status {
+    .brand-sub {
       font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
+      color: var(--text-muted);
+      margin-top: 2px;
     }
 
-    .status-confirmed {
-      background-color: var(--accent-olive-light);
-      color: var(--accent-olive);
-      border: 1px solid #C5D9CA;
-    }
-
-    .status-recommended {
-      background-color: var(--accent-gold-light);
-      color: #8C6A08;
-      border: 1px solid #EAD79B;
-    }
-
-    .status-pending {
-      background-color: var(--accent-terracotta-light);
-      color: var(--accent-terracotta);
-      border: 1px solid #EBC5CA;
-    }
-
-    .status-free {
-      background-color: var(--bg-ivory-alt);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-soft);
-    }
-
-    .badge-cost {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      background-color: #FAF8F5;
-      border: 1px solid var(--border-soft);
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
-
-    .slot-title {
-      font-size: 1.03rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1.45;
-      margin-bottom: 8px;
-    }
-
-    .slot-detail-row {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      margin-bottom: 8px;
-      display: flex;
-      align-items: flex-start;
-      gap: 6px;
-    }
-
-    .slot-detail-label {
-      font-weight: 700;
-      color: var(--text-primary);
-      white-space: nowrap;
-      font-size: 0.86rem;
-    }
-
-    .family-tip-box {
-      background-color: var(--accent-gold-light);
-      border-left: 3.5px solid var(--accent-gold);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      padding: 10px 13px;
-      margin-top: 10px;
-      font-size: 0.89rem;
-      color: #4A3B10;
-      line-height: 1.55;
-    }
-
-    .family-tip-box strong {
-      color: #785904;
-    }
-
-    /* Google Maps Action Buttons */
-    .maps-btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 13px;
-      padding-top: 11px;
-      border-top: 1px dashed var(--border-soft);
-    }
-
-    .btn-map-link {
+    .hotel-pill {
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      text-decoration: none;
-      background-color: var(--bg-ivory);
-      color: var(--accent-terracotta);
-      border: 1px solid #DFC9CC;
-      padding: 7px 12px;
-      border-radius: var(--radius-sm);
-      font-size: 0.82rem;
-      font-weight: 700;
-      transition: all 0.18s ease;
-      min-height: 36px;
-    }
-
-    .btn-map-link:hover, .btn-map-link:active {
-      background-color: var(--accent-terracotta);
-      color: #FFFFFF;
-      border-color: var(--accent-terracotta);
-    }
-
-    /* ==========================================================================
-       6. RESERVATIONS & HOTEL TAB STYLES
-       ========================================================================== */
-    .section-heading {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .hotel-hero-card {
-      background: linear-gradient(145deg, #FFFFFF 0%, #FDF8F8 100%);
-      border: 1.5px solid var(--accent-terracotta);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow-md);
-    }
-
-    .hotel-badge {
-      display: inline-block;
-      background-color: var(--accent-terracotta);
-      color: #FFFFFF;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
-      margin-bottom: 8px;
-    }
-
-    .hotel-name {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 4px;
-    }
-
-    .hotel-address-text {
-      font-size: 0.94rem;
-      color: var(--text-secondary);
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
-
-    .hotel-grid-info {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
-      background-color: var(--bg-ivory);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      margin-bottom: 14px;
-      font-size: 0.88rem;
-    }
-
-    .hotel-action-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .btn-primary-action {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background-color: var(--accent-terracotta);
-      color: #FFFFFF;
+      background: var(--terracotta);
+      color: #fff;
       border: none;
-      padding: 10px 16px;
-      border-radius: var(--radius-sm);
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
-      text-decoration: none;
-      min-height: 42px;
-      transition: background 0.2s;
-    }
-
-    .btn-primary-action:hover {
-      background-color: var(--accent-terracotta-hover);
-    }
-
-    .btn-secondary-action {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background-color: #FFFFFF;
-      color: var(--text-primary);
-      border: 1.5px solid var(--border-soft);
-      padding: 10px 16px;
-      border-radius: var(--radius-sm);
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
-      text-decoration: none;
-      min-height: 42px;
-    }
-
-    .btn-secondary-action:hover {
-      border-color: var(--accent-terracotta);
-      color: var(--accent-terracotta);
-    }
-
-    .res-card {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 15px 17px;
-      margin-bottom: 12px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .res-card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .res-title {
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--text-primary);
-    }
-
-    .res-body {
-      font-size: 0.91rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    .emergency-box {
-      background-color: var(--accent-olive-light);
-      border: 1px solid #C5D9CA;
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-top: 22px;
-    }
-
-    .emergency-box h3 {
-      color: var(--accent-olive);
-      font-size: 1.02rem;
-      margin-bottom: 10px;
-    }
-
-    .emergency-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: 0.9rem;
-    }
-
-    /* ==========================================================================
-       7. HERITAGE STORIES (ACCORDION) TAB STYLES
-       ========================================================================== */
-    .story-filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 18px;
-    }
-
-    .story-filter-chip {
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border-soft);
-      background-color: var(--card-white);
-      color: var(--text-secondary);
-      font-size: 0.83rem;
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 0.76rem;
       font-weight: 600;
       cursor: pointer;
-      min-height: 36px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(139, 38, 53, 0.25);
+      transition: transform 0.15s ease, background 0.15s ease;
     }
 
-    .story-filter-chip.active {
-      background-color: var(--accent-terracotta);
-      color: #FFFFFF;
-      border-color: var(--accent-terracotta);
+    .hotel-pill:active {
+      transform: scale(0.97);
     }
 
-    .story-group-title {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--accent-olive);
-      margin: 20px 0 10px;
-      padding-bottom: 5px;
-      border-bottom: 2px solid var(--border-soft);
-    }
-
-    .accordion-item {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      margin-bottom: 10px;
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .accordion-trigger {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 15px 17px;
-      text-align: left;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .accordion-title-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .accordion-era {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--accent-terracotta);
-      text-transform: uppercase;
-    }
-
-    .accordion-name {
-      font-size: 1.02rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .accordion-icon {
-      font-size: 1.1rem;
-      color: var(--text-muted);
-      transition: transform 0.22s ease;
-      flex-shrink: 0;
-    }
-
-    .accordion-item.open .accordion-icon {
-      transform: rotate(180deg);
-      color: var(--accent-terracotta);
-    }
-
-    .accordion-content {
-      display: none;
-      padding: 0 17px 17px;
-      border-top: 1px solid var(--bg-ivory-alt);
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-    }
-
-    .accordion-item.open .accordion-content {
-      display: block;
-      animation: fadeIn 0.2s ease;
-    }
-
-    .story-block {
-      margin-top: 12px;
-    }
-
-    .story-block-label {
-      font-weight: 700;
-      color: var(--text-primary);
-      display: block;
-      margin-bottom: 3px;
-      font-size: 0.88rem;
-    }
-
-    .family-chat-box {
-      margin-top: 13px;
-      background-color: var(--accent-olive-light);
-      border-left: 3.5px solid var(--accent-olive);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      padding: 11px 13px;
-      color: #213627;
-      font-size: 0.9rem;
-    }
-
-    /* ==========================================================================
-       8. PACKING CHECKLIST & SURVIVAL TIPS TAB STYLES
-       ========================================================================== */
-    .progress-card {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .progress-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-
-    .progress-bar-bg {
-      width: 100%;
-      height: 10px;
-      background-color: var(--bg-ivory-alt);
-      border-radius: var(--radius-pill);
-      overflow: hidden;
-    }
-
-    .progress-bar-fill {
-      height: 100%;
-      background: linear-gradient(90deg, var(--accent-olive), var(--accent-terracotta));
-      border-radius: var(--radius-pill);
-      transition: width 0.3s ease;
-    }
-
-    .checklist-category-card {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 14px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .checklist-cat-title {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--accent-terracotta);
-      margin-bottom: 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .check-item-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 11px;
-      padding: 9px 4px;
-      border-bottom: 1px solid var(--bg-ivory);
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .check-item-row:last-child {
-      border-bottom: none;
-    }
-
-    .check-item-row input[type="checkbox"] {
-      width: 20px;
-      height: 20px;
-      margin-top: 2px;
-      accent-color: var(--accent-olive);
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .check-item-label {
-      font-size: 0.93rem;
-      color: var(--text-primary);
-      transition: color 0.15s;
-    }
-
-    .check-item-row.checked .check-item-label {
-      text-decoration: line-through;
-      color: var(--text-muted);
-    }
-
-    .survival-tips-grid {
+    /* Primary Section Tabs (일정표 vs 정보 허브) */
+    .mode-switch {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 12px;
-      margin-top: 20px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
     }
 
-    .survival-card {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-top: 4px solid var(--accent-gold);
-      border-radius: var(--radius-md);
-      padding: 15px;
-      box-shadow: var(--shadow-sm);
+    .mode-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 4px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
     }
 
-    .survival-card h4 {
-      font-size: 0.98rem;
-      color: var(--text-primary);
-      margin-bottom: 6px;
+    .mode-btn.active {
+      background: var(--text-main);
+      color: #fff;
+      border-color: var(--text-main);
     }
 
-    .survival-card p {
-      font-size: 0.88rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
+    /* Sub-tabs for Days (일차별 보조탭) */
+    .day-tabs-wrap {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
     }
 
-    /* ==========================================================================
-       9. TOAST NOTIFICATION (Replaces alert)
-       ========================================================================== */
-    .toast-notification {
+    .day-tabs-wrap::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-tab {
+      flex: 0 0 auto;
+      background: var(--bg-subtle);
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .day-tab.active {
+      background: var(--terracotta);
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(139, 38, 53, 0.22);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Toast Notification */
+    .toast {
       position: fixed;
       bottom: 24px;
       left: 50%;
-      transform: translateX(-50%) translateY(80px);
-      background-color: #231F20;
-      color: #FFFFFF;
-      padding: 11px 20px;
-      border-radius: var(--radius-pill);
-      font-size: 0.88rem;
-      font-weight: 600;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
-      z-index: 999;
+      transform: translateX(-50%) translateY(20px);
+      background: #22201E;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
       opacity: 0;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
       pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 999;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
       white-space: nowrap;
     }
 
-    .toast-notification.show {
+    .toast.show {
       opacity: 1;
       transform: translateX(-50%) translateY(0);
     }
 
-    @media (max-width: 480px) {
-      .app-title {
-        font-size: 1.1rem;
-      }
-      .slot-card, .day-header-card {
-        padding: 14px 15px;
-      }
+    /* Summary Banner */
+    .summary-card {
+      background: linear-gradient(135deg, #8B2635 0%, #681B27 100%);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-card h2 {
+      font-family: 'Playfair Display', 'Noto Sans KR', serif;
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .summary-item {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 0.78rem;
+    }
+
+    .summary-item strong {
+      display: block;
+      font-size: 0.7rem;
+      color: #F3D9DD;
+      margin-bottom: 2px;
+    }
+
+    /* Day Section Header */
+    .day-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 20px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--terracotta);
+    }
+
+    .day-header:first-child {
+      margin-top: 4px;
+    }
+
+    .day-badge {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: var(--terracotta);
+    }
+
+    .day-theme {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--olive);
+      background: var(--olive-light);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    /* Schedule Event Card */
+    .event-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .event-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .event-time {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      background: var(--terracotta-light);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .status-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .status-done {
+      background: var(--olive-light);
+      color: var(--olive);
+    }
+
+    .status-rec {
+      background: var(--gold-light);
+      color: #8A6910;
+    }
+
+    .status-free {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+    }
+
+    .event-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .event-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .tour-route-box {
+      background: #FBF9F6;
+      border-left: 3px solid var(--gold);
+      padding: 9px 11px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.8rem;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.8rem;
+      background: var(--bg-subtle);
+      padding: 10px 12px;
+      border-radius: 9px;
+      margin-bottom: 10px;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .meta-label {
+      font-weight: 700;
+      color: var(--text-main);
+      min-width: 44px;
+      flex-shrink: 0;
+    }
+
+    .tip-box {
+      font-size: 0.8rem;
+      color: #4A3B10;
+      background: var(--gold-light);
+      padding: 8px 11px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--olive);
+      background: var(--olive-light);
+      padding: 6px 11px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .map-btn:hover {
+      background: #DCE7DE;
+    }
+
+    /* Booking & Accommodation Cards */
+    .section-title {
+      font-family: 'Playfair Display', 'Noto Sans KR', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin: 8px 0 12px;
+    }
+
+    .hotel-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--terracotta);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .copy-btn {
+      background: var(--terracotta);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .booking-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .booking-item.cancelled {
+      opacity: 0.62;
+      background: #F6F4F1;
+    }
+
+    /* Story Accordion */
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+    }
+
+    .filter-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-chip {
+      flex: 0 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .filter-chip.active {
+      background: var(--olive);
+      color: #fff;
+      border-color: var(--olive);
+    }
+
+    .story-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .story-header {
+      padding: 14px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .story-body {
+      display: none;
+      padding: 0 15px 15px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .story-card.open .story-body {
+      display: block;
+      padding-top: 12px;
+    }
+
+    .story-q {
+      background: var(--terracotta-light);
+      color: var(--terracotta);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.82rem;
+      margin-top: 10px;
+    }
+
+    /* Checklist */
+    .progress-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .progress-bar-bg {
+      height: 10px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--olive);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .check-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .check-group h3 {
+      font-size: 0.92rem;
+      color: var(--terracotta);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+      cursor: pointer;
+    }
+
+    .check-row:last-child {
+      border-bottom: none;
+    }
+
+    .check-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--olive);
+      flex-shrink: 0;
+    }
+
+    .check-row.checked .check-title {
+      text-decoration: line-through;
+      color: var(--text-light);
+    }
+
+    .check-title {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .check-sub {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .hidden {
+      display: none !important;
     }
   </style>
 </head>
 <body>
 
-  <!-- ========================================================================
-       STICKY HEADER & DUAL-GROUP HORIZONTAL NAVIGATION
-       ======================================================================== -->
-  <div class="sticky-top-wrapper">
-    <header class="app-header">
-      <div class="header-top-row">
-        <div class="brand-block">
-          <span class="eyebrow-tag">ROMA &amp; NAPOLI · WINTER 2026</span>
-          <h1 class="app-title">🇮🇹 로마 · 나폴리 6박 7일 가족 여행 가이드</h1>
-          <p class="app-subtitle">2026.12.19(토) – 12.25(금) · 성인 2명 &amp; 중학생 1명</p>
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="title-row">
+        <div>
+          <div class="brand-title">🇮🇹 Roma &amp; Napoli 2026</div>
+          <div class="brand-sub">12.19(토) ~ 12.25(금) · 6박 7일 가족 여행 가이드</div>
         </div>
-        <button type="button" class="hotel-pill-btn" id="quickHotelBtn" title="숙소 상세 정보로 이동 및 주소 복사">
-          🏨 숙소: iQ Hotel Roma
-        </button>
-      </div>
-    </header>
-
-    <!-- Horizontal Scrollable Navigation -->
-    <nav class="nav-bar-container" aria-label="여행 일정 및 정보 메뉴">
-      <!-- Group 1: Day Tabs -->
-      <div class="nav-group" id="dayNavGroup">
-        <button type="button" class="tab-btn-day active" data-tab="all">전체</button>
-        <button type="button" class="tab-btn-day" data-tab="day1">Day 1 (12/19 토)</button>
-        <button type="button" class="tab-btn-day" data-tab="day2">Day 2 (12/20 일)</button>
-        <button type="button" class="tab-btn-day" data-tab="day3">Day 3 (12/21 월)</button>
-        <button type="button" class="tab-btn-day" data-tab="day4">Day 4 (12/22 화)</button>
-        <button type="button" class="tab-btn-day" data-tab="day5">Day 5 (12/23 수)</button>
-        <button type="button" class="tab-btn-day" data-tab="day6">Day 6 (12/24 목)</button>
-        <button type="button" class="tab-btn-day" data-tab="day7">Day 7 (12/25 금)</button>
+        <button class="hotel-pill" onclick="jumpToHotel()">🏨 숙소: iQ Hotel</button>
       </div>
 
-      <div class="nav-divider" aria-hidden="true"></div>
+      <!-- 1차 메인 모드 전환 탭 -->
+      <nav class="mode-switch" aria-label="주요 메뉴">
+        <button class="mode-btn active" data-mode="schedule" onclick="switchMode('schedule')">🗓️ 일차별 일정</button>
+        <button class="mode-btn" data-mode="bookings" onclick="switchMode('bookings')">🎫 예약·숙소</button>
+        <button class="mode-btn" data-mode="stories" onclick="switchMode('stories')">🏛️ 유적지 스토리</button>
+        <button class="mode-btn" data-mode="checklist" onclick="switchMode('checklist')">🎒 준비물·팁</button>
+      </nav>
 
-      <!-- Group 2: Helper / Info Tabs -->
-      <div class="nav-group" id="infoNavGroup">
-        <button type="button" class="tab-btn-info" data-tab="reservations">🎫 예약·숙소</button>
-        <button type="button" class="tab-btn-info" data-tab="stories">🏛️ 유적지 스토리</button>
-        <button type="button" class="tab-btn-info" data-tab="packing">🎒 준비물·팁</button>
+      <!-- 2차 일차별 보조탭 (일차별 일정 모드에서만 표시) -->
+      <div class="day-tabs-wrap" id="daySubTabs">
+        <button class="day-tab active" data-day="all" onclick="filterDay('all')">전체 일정</button>
+        <button class="day-tab" data-day="1" onclick="filterDay('1')">Day 1 (12/19 토)</button>
+        <button class="day-tab" data-day="2" onclick="filterDay('2')">Day 2 (12/20 일)</button>
+        <button class="day-tab" data-day="3" onclick="filterDay('3')">Day 3 (12/21 월)</button>
+        <button class="day-tab" data-day="4" onclick="filterDay('4')">Day 4 (12/22 화)</button>
+        <button class="day-tab" data-day="5" onclick="filterDay('5')">Day 5 (12/23 수)</button>
+        <button class="day-tab" data-day="6" onclick="filterDay('6')">Day 6 (12/24 목)</button>
+        <button class="day-tab" data-day="7" onclick="filterDay('7')">Day 7 (12/25 금)</button>
       </div>
-    </nav>
-  </div>
+    </div>
+  </header>
 
-  <!-- ========================================================================
-       MAIN DYNAMIC CONTENT CONTAINER
-       ======================================================================== -->
-  <main class="main-container" id="mainContent" role="main"></main>
+  <main class="container">
+    <!-- ==================== 1. 일차별 일정 섹션 ==================== -->
+    <section id="sec-schedule">
+      <div class="summary-card" id="tripSummaryBanner">
+        <h2>로마 &amp; 나폴리 6박 7일 최종 동선</h2>
+        <div style="font-size:0.82rem; color:#F5E6E8;">성인 2명 · 중학생 1명 | 거점: iQ Hotel Roma (테르미니역 도보 7분)</div>
+        <div class="summary-grid">
+          <div class="summary-item">
+            <strong>✈️ 핀에어 항공편</strong>
+            12/19 09:55 도착 · 12/25 10:40 출발
+          </div>
+          <div class="summary-item">
+            <strong>🚄 나폴리 고속열차 (확정)</strong>
+            12/21(월) 08:05발 ⇄ 19:40복귀
+          </div>
+          <div class="summary-item">
+            <strong>🎨 바티칸 투어 (확정)</strong>
+            12/22(화) 08:00 미팅 (투어퍼즐)
+          </div>
+          <div class="summary-item">
+            <strong>🏛️ 콜로세움 통합권 (확정)</strong>
+            12/23(수) 09:30 입장 확정
+          </div>
+        </div>
+      </div>
 
-  <!-- Toast Notification -->
-  <div class="toast-notification" id="toastMsg" role="status" aria-live="polite"></div>
+      <div id="scheduleList"></div>
+    </section>
 
-  <!-- ========================================================================
-       APPLICATION DATA & LOGIC (VANILLA JS)
-       ======================================================================== -->
+    <!-- ==================== 2. 예약·숙소 섹션 ==================== -->
+    <section id="sec-bookings" class="hidden">
+      <h2 class="section-title">🏨 숙소 베이스캠프 정보</h2>
+      <div class="hotel-card">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;">
+          <div>
+            <div style="font-size:1.05rem; font-weight:700; color:var(--terracotta);">iQ Hotel Roma (아이큐 호텔 로마)</div>
+            <div style="font-size:0.84rem; color:var(--text-muted); margin-top:4px;">📍 Via Firenze 8, 00184 Roma RM, Italy</div>
+            <div style="font-size:0.8rem; color:var(--olive); margin-top:4px;">🚇 테르미니역(Termini) 1번 플랫폼 방면 도보 7분 / Repubblica역 도보 3분</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button class="copy-btn" onclick="copyAddress()">📋 영문 주소 복사</button>
+            <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=iQ+Hotel+Roma+Via+Firenze+8+Roma" target="_blank" rel="noopener">📍 구글 지도</a>
+          </div>
+        </div>
+        <div class="tip-box" style="margin-top:12px; margin-bottom:0;">
+          💡 <strong>체크인/아웃 팁:</strong> 첫날(12/19) 오전 도착 시 프론트 무료 짐 보관 후 바로 도보 산책 시작 가능. 루프탑 테라스에서 로마 오페라 극장 전망 감상 추천. (현지 도시세 135€ 현장 결제)
+        </div>
+      </div>
+
+      <h2 class="section-title">🎫 사전 예약 및 티켓 현황</h2>
+      <div id="bookingList"></div>
+    </section>
+
+    <!-- ==================== 3. 유적지 스토리 섹션 ==================== -->
+    <section id="sec-stories" class="hidden">
+      <h2 class="section-title">🏛️ 인문학 &amp; 유적지 스토리 가이드</h2>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:10px;">
+        이동 중이나 관람 직전 중학생 자녀와 함께 읽어보세요. 카드를 누르면 관전 포인트와 대화 주제가 열립니다.
+      </p>
+      <div class="filter-row" id="storyFilters">
+        <button class="filter-chip active" onclick="filterStories('all', this)">전체 (12곳)</button>
+        <button class="filter-chip" onclick="filterStories('고대 로마 제국의 심장', this)">🏛️ 고대 로마</button>
+        <button class="filter-chip" onclick="filterStories('바티칸 & 르네상스', this)">🎨 바티칸·르네상스</button>
+        <button class="filter-chip" onclick="filterStories('바로크 로마의 극치', this)">⛲ 바로크 로마</button>
+        <button class="filter-chip" onclick="filterStories('나폴리 & 남부 역사', this)">🌋 나폴리·남부</button>
+      </div>
+      <div id="storyList"></div>
+    </section>
+
+    <!-- ==================== 4. 준비물·팁 섹션 ==================== -->
+    <section id="sec-checklist" class="hidden">
+      <h2 class="section-title">🎒 가족 여행 패킹 &amp; 준비 체크리스트</h2>
+      <div class="progress-box">
+        <div style="display:flex; justify-content:space-between; font-size:0.85rem; font-weight:700;">
+          <span>패킹 및 사전 준비 완료율</span>
+          <span id="progressText" style="color:var(--olive);">0 / 0 (0%)</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progressBar"></div>
+        </div>
+      </div>
+
+      <div id="checklistContainer"></div>
+
+      <h2 class="section-title" style="margin-top:20px;">🛡️ 이탈리아 현지 실전 생존 팁</h2>
+      <div class="event-card">
+        <div class="event-title">1. 소매치기·도난 원천 차단 수칙</div>
+        <div class="event-desc" style="margin-bottom:0;">
+          • <strong>테르미니역, 지하철 A/B선, 나폴리 스파카 나폴리</strong>에서는 백팩을 반드시 앞으로 메거나 외투 안쪽 슬링백 착용.<br>
+          • 식당 테이블 위에 스마트폰을 올려두지 말고, 사진 촬영 시 스마트폰 스트랩 손목 착용 필수.
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-title">2. 입장 신분증(여권) &amp; 복장 규정</div>
+        <div class="event-desc" style="margin-bottom:0;">
+          • <strong>콜로세움·바티칸 투어·박물관 청소년 할인:</strong> 방문자 전원 <strong>실물 여권</strong>(또는 여권 사본+신분증, 콜로세움·바티칸은 실물 여권 강력 권장) 필수 지참.<br>
+          • <strong>바티칸·대성당 복장:</strong> 민소매, 모자, 무릎 위 짧은 반바지/치마 입장 제한.
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-title">3. 로마 대중교통 &amp; 화장실 팁</div>
+        <div class="event-desc" style="margin-bottom:0;">
+          • 버스·지하철은 <strong>트래블월렛/트래블로그 컨택리스 카드</strong> 단말기 태그(Tap &amp; Go)로 1인 1카드 간편 탑승 가능 (100분 무료 환승).<br>
+          • 유료 공중화장실(1~1.5€) 대비 1€·2€ 동전 및 휴대용 물티슈·티슈 상시 휴대.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
   <script>
-    (function () {
-      'use strict';
+    const scheduleData = [
+      // DAY 1
+      {
+        day: 1,
+        dateLabel: "Day 1 · 12/19 (토)",
+        theme: "로마 도착 & 숙소 주변 도보 산책",
+        time: "오전 (09:55~12:00)",
+        status: "done",
+        statusText: "✈️ 09:55 FCO 도착",
+        title: "로마 피우미치노 공항(FCO) 도착 ➡️ 테르미니역 이동 ➡️ iQ Hotel 짐 보관",
+        desc: "09:55 정시 도착 후 입국 심사 및 수하물 수취 ➡️ 레오나르도 익스프레스 공항철도(32분 직통) 탑승 ➡️ 호텔 프론트 짐 보관(얼리 체크인 가능 시 입실).",
+        transit: "공항철도 레오나르도 익스프레스 11:00~11:30경 탑승 ➡️ 테르미니역 1번 플랫폼 방면 도보 7분",
+        cost: "공항철도 편도 42€ (14€×3인)",
+        tip: "택시 없이 도보 7분이면 호텔 도착! 짐을 맡기고 가벼운 옷차림으로 첫날 도보 일정 시작.",
+        mapQuery: "iQ Hotel Roma Via Firenze 8"
+      },
+      {
+        day: 1,
+        dateLabel: "Day 1 · 12/19 (토)",
+        theme: "로마 도착 & 숙소 주변 도보 산책",
+        time: "점심 (12:30~14:00)",
+        status: "free",
+        statusText: "🍝 첫 현지식",
+        title: "숙소 인근 몬티(Monti) 지구 또는 비아 나치오날레 첫 점심 식사",
+        desc: "장시간 비행 후 무리하지 않고 숙소 도보 5~10분 거리의 감성 골목 몬티 지구 트라토리아에서 정통 로마 파스타와 피자로 여유로운 첫 식사.",
+        transit: "iQ Hotel에서 도보 5~10분 산책 이동",
+        cost: "3인 점심 약 50~60€",
+        tip: "비행 직후이므로 피로를 고려해 숙소 바로 옆 생활권을 익히며 편안하게 식사.",
+        mapQuery: "Rione Monti Rome"
+      },
+      {
+        day: 1,
+        dateLabel: "Day 1 · 12/19 (토)",
+        theme: "로마 도착 & 숙소 주변 도보 산책",
+        time: "오후 (14:30~17:30)",
+        status: "free",
+        statusText: "⛪ 무료 관람",
+        title: "산타 마리아 마조레 대성당 관람 ➡️ 비아 나치오날레 도보 산책 ➡️ 체크인 휴식",
+        desc: "숙소 도보 6분 거리의 로마 4대 대성당(5세기 황금 모자이크 & 아기 예수 말구유 성유물) 관람 후 비아 나치오날레 거리를 둘러보고 호텔 정식 체크인 및 휴식.",
+        transit: "호텔 ➡️ 산타 마리아 마조레 대성당 도보 6분 ➡️ 비아 나치오날레 도보 산책 ➡️ 호텔 복귀",
+        cost: "대성당 입장 무료",
+        tip: "성탄 시즌 대성당 내부 구유 장식 감상 최적. 체크인 후 1~2시간 충분한 휴식으로 시차 적응.",
+        mapQuery: "Basilica Papale di Santa Maria Maggiore Rome"
+      },
+      {
+        day: 1,
+        dateLabel: "Day 1 · 12/19 (토)",
+        theme: "로마 도착 & 숙소 주변 도보 산책",
+        time: "저녁 (18:00~20:00)",
+        status: "free",
+        statusText: "🌙 야간 골목 산책",
+        title: "몬티 지구 감성 골목 산책 (비아 우르바나 & 마돈나 데이 몬티 광장) ➡️ 저녁 & 젤라또",
+        desc: "숙소 도보 7분 거리의 몬티 지구 골목에서 성탄 조명을 감상하며 로컬 맛집에서 카르보나라·아마트리치아나 저녁 식사 및 수제 젤라또 후 조기 취침.",
+        transit: "iQ Hotel ⇄ Via Urbana 도보 왕복 약 1.3km",
+        cost: "3인 저녁 50~70€, 젤라또 10€",
+        tip: "이후 일정과 일부 겹치더라도 첫날은 숙소 반경 1km 이내 지리를 익히며 체력을 아끼는 것이 핵심.",
+        mapQuery: "Piazza della Madonna dei Monti Rome"
+      },
 
-      /* ----------------------------------------------------------------------
-         1. COMPLETE ITINERARY DATA (Days 1 to 7)
-         ---------------------------------------------------------------------- */
-      const ITINERARY_DATA = [
-        {
-          id: 'day1',
-          dayLabel: 'Day 1 · 12월 19일 (토)',
-          theme: '로마 도착 & 숙소 주변 도보 워밍업',
-          intensity: '🚶 도보 약 4.5km · 시차 적응형',
-          slots: [
-            {
-              time: '오전 (09:55~12:00)',
-              statusType: 'confirmed',
-              statusText: '✅ 항공 예매 완료',
-              cost: '공항철도 42€ (14€×3인)',
-              title: 'FCO 공항 도착(09:55) ➡️ 레오나르도 익스프레스(32분) ➡️ 테르미니역 ➡️ iQ Hotel Roma 짐 보관',
-              detail: '입국 심사 및 수하물 수령 후 공항역에서 직통 열차 탑승, 로마 중앙역(Termini) 도착 후 숙소에 짐을 먼저 맡깁니다.',
-              transit: '레오나르도 익스프레스(무정차 32분) + 테르미니역 1번 플랫폼 방면 도보 7분',
-              tip: '테르미니역 1번 플랫폼 방면 출구로 나오면 경사 없이 도보 7분 거리입니다. 짐 보관 후 가벼운 옷차림으로 출발하세요.',
-              maps: [
-                { label: '피우미치노 공항(FCO)', query: 'Fiumicino Airport Rome' },
-                { label: 'iQ Hotel Roma', query: 'iQ Hotel Roma Via Firenze 8 Rome' }
-              ]
-            },
-            {
-              time: '점심 (12:30~14:00)',
-              statusType: 'free',
-              statusText: '🍽️ 현지 식사',
-              cost: '3인 약 50~60€',
-              title: '숙소 인근 몬티(Monti) 지구 또는 비아 나치오날레 첫 점심',
-              detail: '장거리 비행 직후 무리하지 않고 로마 정통 카르보나라·아마트리치아나 파스타로 첫 식사를 즐깁니다.',
-              transit: '숙소에서 도보 5~10분 이동',
-              tip: '비행 피로를 고려해 숙소 도보 5~10분 내 편안한 트라토리아 식사를 추천합니다. (12:30 오픈 시간 맞추면 대기 없음)',
-              maps: [
-                { label: '몬티 지구 식당가', query: 'Rione Monti Trattoria Rome' }
-              ]
-            },
-            {
-              time: '오후 (14:30~17:30)',
-              statusType: 'free',
-              statusText: '🆓 무료 관람',
-              cost: '무료',
-              title: '숙소 주변 도보 워밍업 (레푸블리카 광장 & 산타 마리아 델리 안젤리 성당 ➡️ 산타 마리아 마조레 대성당 ➡️ 비아 나치오날레 ➡️ 호텔 체크인 & 휴식)',
-              detail: '미켈란젤로가 고대 로마 목욕탕을 개조해 설계한 성당과 로마 4대 대성당 중 하나인 산타 마리아 마조레 대성당을 둘러봅니다.',
-              transit: '전 구간 도보 이동 (호텔 반경 500m 이내)',
-              tip: '호텔 반경 500m 내 주요 성당·광장을 도보로 훑어보며 동네 지리를 익히세요. 16:00경 체크인 후 객실에서 1~2시간 충분히 휴식합니다.',
-              maps: [
-                { label: '레푸블리카 광장', query: 'Piazza della Repubblica Rome' },
-                { label: '산타 마리아 마조레 대성당', query: 'Basilica di Santa Maria Maggiore Rome' }
-              ]
-            },
-            {
-              time: '저녁 (18:00~20:30)',
-              statusType: 'free',
-              statusText: '🌙 야경 산책',
-              cost: '저녁 약 50~70€, 젤라또 10€',
-              title: '숙소 주변 야경 워밍업 (퀴리날레 궁전 광장 전망 ➡️ 트레비 분수 첫인상 야경 ➡️ 몬티 지구 골목 산책 & 로컬 파스타 저녁)',
-              detail: '로마 시내가 내려다보이는 퀴리날레 언덕을 거쳐 조명이 켜진 트레비 분수의 밤 풍경을 먼저 만나봅니다.',
-              transit: '도보 약 3km 산책 코스',
-              tip: '수요일 주간 방문 전 밤 조명 켜진 트레비 분수와 퀴리날레 야경을 미리 훑어보는 산책입니다. 야간 트레비 분수 인파 속 소매치기에 유의하세요.',
-              maps: [
-                { label: '퀴리날레 광장', query: 'Piazza del Quirinale Rome' },
-                { label: '트레비 분수', query: 'Trevi Fountain Rome' }
-              ]
-            }
-          ]
-        },
-        {
-          id: 'day2',
-          dayLabel: 'Day 2 · 12월 20일 (일)',
-          theme: '보르게세 공원 힐링 & 북부 광장·다빈치 체험',
-          intensity: '🌿 여유 힐링 · 도보 약 5km',
-          slots: [
-            {
-              time: '오전 (10:00~12:30)',
-              statusType: 'free',
-              statusText: '🆓 무료 산책',
-              cost: '지하철 1.5€×3 (만 10세 이상 동일)',
-              title: '보르게세 공원(Villa Borghese) 산책 ➡️ 핀초 언덕 전망대 ➡️ 포폴로 광장',
-              detail: '로마 시민들의 휴식처인 보르게세 공원을 거닐고, 핀초 테라스에서 포폴로 광장과 바티칸 성 베드로 대성당 돔 파노라마 뷰를 감상합니다.',
-              transit: '지하철 A선 Repubblica역 ➡️ Flaminio역(7분) 하차 후 도보',
-              tip: '보르게세 미술관 대신 넓은 공원 산책과 핀초 언덕의 성 베드로 대성당 파노라마 뷰를 감상하세요 (09:30경 여유 출발).',
-              maps: [
-                { label: '핀초 언덕 전망대', query: 'Terrazza del Pincio Rome' },
-                { label: '포폴로 광장', query: 'Piazza del Popolo Rome' }
-              ]
-            },
-            {
-              time: '오후 (12:30~17:30)',
-              statusType: 'recommended',
-              statusText: '📌 현장/사전 권장',
-              cost: '다빈치 박물관 3인 약 34~38€, 점심 50~65€',
-              title: '스페인 광장 ➡️ 모스트라 디 레오나르도 다빈치 박물관 ➡️ 숙소 조기 휴식',
-              detail: '스페인 계단 인증샷을 남긴 뒤, 중학생 아이가 직접 만지고 작동해 볼 수 있는 다빈치 발명품 체험 박물관을 관람합니다.',
-              transit: '도보 이동 후 Spagna역 지하철 A선 또는 40/64번 버스 복귀',
-              tip: '일요일 구시가지 인파를 피해 스페인 광장·실내 다빈치 체험 후 17:30 조기 복귀합니다. 테르미니역 지하 Conad 마트에서 내일 아침 기차 간식을 미리 구매하세요!',
-              maps: [
-                { label: '스페인 광장', query: 'Spanish Steps Rome' },
-                { label: '다빈치 박물관', query: 'Mostra di Leonardo Piazza della Cancelleria Rome' },
-                { label: '테르미니 Conad 마트', query: 'Conad Roma Termini' }
-              ]
-            }
-          ]
-        },
-        {
-          id: 'day3',
-          dayLabel: 'Day 3 · 12월 21일 (월)',
-          theme: '나폴리 고속열차 당일치기 (화덕 피자 & 폼페이 유물)',
-          intensity: '🚄 기차 당일치기 · 도보 약 7.5km',
-          slots: [
-            {
-              time: '오전 (07:35~09:18)',
-              statusType: 'confirmed',
-              statusText: '✅ 예매 완료',
-              cost: '고속열차 예매 완료',
-              title: '숙소 집결 ➡️ 테르미니역 도보 7분 ➡️ Frecciarossa 고속열차(08:05~09:18) 나폴리 중앙역 도착',
-              detail: '이탈리아 초고속 열차 프레치아로사를 타고 단 1시간 13분 만에 남부 항구 도시 나폴리에 도착합니다.',
-              transit: '도보 7분 + Frecciarossa 고속열차 (08:05 출발)',
-              tip: '출발 15분 전 전광판에서 플랫폼(Binario) 번호를 확인해 대기하시고, 모바일 QR 탑승권과 여권을 준비하세요.',
-              maps: [
-                { label: '로마 테르미니역', query: 'Roma Termini Station' },
-                { label: '나폴리 중앙역', query: 'Napoli Centrale Station' }
-              ]
-            },
-            {
-              time: '오전 (09:30~11:00)',
-              statusType: 'free',
-              statusText: '🎄 성탄 시즌 명소',
-              cost: '지하철 1회권 1.5€×3',
-              title: '스파카 나폴리 구시가지 ➡️ 산 그레고리오 아르메노(성탄 프레세페 수공예 거리)',
-              detail: '나폴리 구시가지를 일직선으로 가르는 활기찬 골목과 1년 내내 크리스마스 구유(프레세페) 인형을 제작하는 장인 거리를 탐방합니다.',
-              transit: '지하철 1호선 Garibaldi역 ➡️ Dante 또는 Università역',
-              tip: '성탄 직전 시즌이라 인파가 매우 밀집되는 구간입니다. 가방은 반드시 앞으로 메고 소매치기에 각별히 주의하세요.',
-              maps: [
-                { label: '산 그레고리오 아르메노', query: 'Via San Gregorio Armeno Naples' },
-                { label: '스파카 나폴리', query: 'Spaccanapoli Naples' }
-              ]
-            },
-            {
-              time: '점심 (11:00~12:30)',
-              statusType: 'free',
-              statusText: '🍕 오픈런 추천',
-              cost: '3인 약 35~45€',
-              title: '나폴리 정통 화덕 피자 오픈런 (L\'Antica Pizzeria da Michele 또는 Sorbillo)',
-              detail: '피자의 본고장 나폴리에서 450도 참나무 화덕에 구워낸 쫄깃한 마르게리타 & 마리나라 피자를 맛봅니다.',
-              transit: '구시가지 도보 이동',
-              tip: '11:00 이전 도착 즉시 매장 입구 직원에게 인원수를 말하고 번호표(Numero)를 수령하는 것이 대기 시간을 줄이는 핵심입니다.',
-              maps: [
-                { label: '다 미켈레 피자', query: "L'Antica Pizzeria da Michele Naples" },
-                { label: '소르빌로 피자', query: 'Gino e Toto Sorbillo Naples' }
-              ]
-            },
-            {
-              time: '오후 (13:00~15:30)',
-              statusType: 'recommended',
-              statusText: '🏛️ 월요일 정상 개관',
-              cost: '성인 22€×2, 미성년 무료/할인',
-              title: '나폴리 국립 고고학 박물관(MANN) 관람 (또는 산세베로 예배당/나폴리 지하도시)',
-              detail: '폼페이와 헤르쿨라네움에서 발굴된 진품 모자이크, 프레스코화, 대형 조각상들이 집결된 세계 최고 수준의 고고학 박물관입니다.',
-              transit: '구시가지에서 도보 10분',
-              tip: '월요일 정상 개관합니다! 교과서에 나오는 알렉산더 대왕 모자이크 진품을 꼭 관람하시고, 청소년 무료/할인 확인용 실물 여권을 지참하세요.',
-              maps: [
-                { label: '나폴리 국립 고고학 박물관', query: 'Museo Archeologico Nazionale di Napoli' }
-              ]
-            },
-            {
-              time: '오후 (15:45~17:00)',
-              statusType: 'free',
-              statusText: '☕ 디저트 티타임',
-              cost: '지하철 1.5€×3 + 간식 약 15€',
-              title: '지하철 1호선 Toledo역 예술 감상 ➡️ 톨레도 거리 산책 & 스폴리아텔라·에스프레소 티타임',
-              detail: '유럽에서 가장 아름다운 지하철역으로 꼽히는 톨레도역의 푸른 빛 모자이크 홀을 감상하고 나폴리 명물 패스트리 스폴리아텔라를 맛봅니다.',
-              transit: '지하철 1호선 Museo역 ➡️ Toledo역(2정거장)',
-              tip: '에스컬레이터를 타고 올라가며 천장의 바다 빛 조명을 배경으로 가족사진을 남겨보세요.',
-              maps: [
-                { label: '톨레도 지하철역', query: 'Toledo Metro Station Naples' },
-                { label: '톨레도 거리', query: 'Via Toledo Naples' }
-              ]
-            },
-            {
-              time: '늦은 오후 (17:15~19:15)',
-              statusType: 'free',
-              statusText: '🌅 나폴리 만 일몰',
-              cost: '지하철 1.5€×3',
-              title: '플레비시토 광장 & 카스텔 누오보·나폴리 만 바다 일몰 조망 ➡️ 나폴리 중앙역 복귀',
-              detail: '웅장한 플레비시토 광장과 바닷가 산책로에서 베수비오 화산과 나폴리 만의 황혼을 감상한 뒤 기차역으로 복귀합니다.',
-              transit: '도보 산책 후 Municipio역 지하철 1호선 ➡️ Garibaldi(중앙역)',
-              tip: '퇴근 시간 교통 혼잡을 고려해 늦어도 19:15까지 나폴리 중앙역에 도착하는 것을 권장합니다.',
-              maps: [
-                { label: '플레비시토 광장', query: 'Piazza del Plebiscito Naples' },
-                { label: '카스텔 누오보', query: 'Castel Nuovo Naples' }
-              ]
-            },
-            {
-              time: '저녁 (19:40~21:10)',
-              statusType: 'confirmed',
-              statusText: '✅ 예매 완료',
-              cost: '고속열차 예매 완료',
-              title: '나폴리 중앙역 ➡️ 테르미니역 고속열차 복귀(19:40~20:55) ➡️ 숙소 복귀 휴식',
-              detail: '고속열차를 타고 로마 테르미니역으로 편안하게 복귀한 뒤 숙소에서 휴식을 취합니다.',
-              transit: 'Frecciarossa 고속열차 (19:40 출발) + 도보 7분',
-              tip: '기차 안에서 역내 구매한 샌드위치나 과일로 간단히 저녁을 해결하면 숙소 도착 후 바로 쉴 수 있습니다.',
-              maps: [
-                { label: 'iQ Hotel Roma', query: 'iQ Hotel Roma Via Firenze 8 Rome' }
-              ]
-            }
-          ]
-        },
-        {
-          id: 'day4',
-          dayLabel: 'Day 4 · 12월 22일 (화)',
-          theme: '바티칸 시국 투어 & 산탄젤로 성 야경',
-          intensity: '🎨 집중 예술 관람 · 도보 약 6km',
-          slots: [
-            {
-              time: '오전 (08:30~13:30)',
-              statusType: 'confirmed',
-              statusText: '✅ 예매 완료 (08:30)',
-              cost: '투어 및 입장권 예매 완료',
-              title: '바티칸 박물관 & 시스티나 성당 현지 가이드 투어 (천장화, 최후의 심판, 라파엘로의 방)',
-              detail: '세계 최대 규모의 바티칸 박물관 핵심 걸작들과 미켈란젤로의 불멸의 프레스코화가 있는 시스티나 성당을 전문 해설과 함께 관람합니다.',
-              transit: '지하철 A선 Repubblica역 ➡️ Ottaviano역(12분) 하차 후 도보 7분',
-              tip: '성당 복장 규정 준수(민소매·무릎 위 반바지·모자 불가) 및 티켓 대조용 실물 여권을 전원 반드시 지참하세요!',
-              maps: [
-                { label: '바티칸 박물관 입구', query: 'Vatican Museums Entrance' }
-              ]
-            },
-            {
-              time: '오후 (14:00~18:00)',
-              statusType: 'free',
-              statusText: '🎄 성탄 트리 & 야경',
-              cost: '대성당 무료 (쿠폴라 전망대 10€)',
-              title: '성 베드로 대성당 & 광장 대형 성탄 트리 ➡️ 산탄젤로 성(천사의 성) 야경 산책',
-              detail: '가톨릭의 총본산 성 베드로 대성당 내부(피에타 조각상)와 광장의 초대형 크리스마스 트리를 보고, 천사의 다리를 건너 산탄젤로 성 야경을 즐깁니다.',
-              transit: '도보 산책 후 64번 또는 40번 급행버스로 숙소 앞 Nazionale 정류장 하차',
-              tip: '화려한 조명이 켜지는 17:00 무렵 천사의 다리(Ponte Sant\'Angelo) 위에서 보는 산탄젤로 성과 성 베드로 돔 뷰가 압권입니다.',
-              maps: [
-                { label: '성 베드로 광장', query: 'St. Peter\'s Square Vatican City' },
-                { label: '산탄젤로 성', query: 'Castel Sant\'Angelo Rome' }
-              ]
-            }
-          ]
-        },
-        {
-          id: 'day5',
-          dayLabel: 'Day 5 · 12월 23일 (수)',
-          theme: '콜로세움·포로 로마노 & 평일 역사지구 보행 벨트',
-          intensity: '🏛️ 고대 유적 하이라이트 · 도보 약 7km',
-          slots: [
-            {
-              time: '오전 (09:30~12:30)',
-              statusType: 'confirmed',
-              statusText: '✅ 예매 완료 (09:30)',
-              cost: '통합권 예매 완료',
-              title: '고대 로마 핵심 정복 (콜로세움 내부 ➡️ 팔라티노 언덕 ➡️ 포로 로마노)',
-              detail: '로마 제국의 상징 콜로세움 투기장 내부를 관람한 뒤, 로마 건국 신화가 깃든 팔라티노 언덕과 고대 정치·경제 중심지 포로 로마노를 걷습니다.',
-              transit: '지하철 B선 Cavour역 ➡️ Colosseo역(1정거장) 또는 숙소에서 도보 20분',
-              tip: '보안 검색 및 여권 대조를 위해 09:10까지 도착을 권장합니다. 방문자 전원(중학생 포함) 실물 여권 대조가 필수입니다!',
-              maps: [
-                { label: '콜로세움', query: 'Colosseum Rome' },
-                { label: '포로 로마노', query: 'Roman Forum Rome' }
-              ]
-            },
-            {
-              time: '오후 (13:30~18:00)',
-              statusType: 'recommended',
-              statusText: '☕ 도보 벨트 & 카페',
-              cost: '판테온 성인 5€×2(청소년 무료), 카페 약 15~25€',
-              title: '조국의 제단(외관) ➡️ 트레비 분수(주간) ➡️ 판테온 & 3대 카페(타차도로·지올리띠) ➡️ 나보나 광장 크리스마스 마켓',
-              detail: '2,000년 전 콘크리트 돔의 기적 판테온을 관람하고 로마 3대 커피·젤라또를 맛본 뒤, 나보나 광장의 활기찬 크리스마스 마켓을 구경합니다.',
-              transit: '전 구간 평지 직선 도보 산책 코스',
-              tip: '판테온 입장 시 성인 2명만 현장/온라인 5€ 결제하며 만 18세 미만 청소년은 여권 제시 시 무료입니다.',
-              maps: [
-                { label: '판테온', query: 'Pantheon Rome' },
-                { label: '타차도로 카페', query: 'La Casa del Caffe Tazza d\'Oro Rome' },
-                { label: '지올리띠 젤라또', query: 'Giolitti Rome' },
-                { label: '나보나 광장', query: 'Piazza Navona Rome' }
-              ]
-            },
-            {
-              time: '저녁 (18:00~)',
-              statusType: 'free',
-              statusText: '🍝 로컬 미식 저녁',
-              cost: '3인 약 80~100€',
-              title: '트라스테베레 지구 골목 산책 & 현지 미식 저녁 (다 엔조 알 29 등)',
-              detail: '테베레 강 건너 중세 감성이 살아있는 트라스테베레 골목에서 현지인들이 사랑하는 정통 로마 요리를 만끽합니다.',
-              transit: '폰테 시스토(Ponte Sisto) 다리 도보 15분 / 귀가 시 H번 급행버스 숙소 앞 하차',
-              tip: '인기 식당(Da Enzo al 29 등)은 19:00 오픈 20~30분 전 줄을 서면 1차 입장이 가능합니다. 귀가 시 H번 버스가 숙소 근처까지 한 번에 연결됩니다.',
-              maps: [
-                { label: '트라스테베레 광장', query: 'Piazza di Santa Maria in Trastevere Rome' },
-                { label: 'Da Enzo al 29', query: 'Da Enzo al 29 Rome' }
-              ]
-            }
-          ]
-        },
-        {
-          id: 'day6',
-          dayLabel: 'Day 6 · 12월 24일 (목)',
-          theme: '성탄 이브 도심 역사 산책 & 몬티 가족 만찬',
-          intensity: '🎄 성탄 이브 · 단축 운영 대비',
-          slots: [
-            {
-              time: '오전 (09:30~12:00)',
-              statusType: 'recommended',
-              statusText: '📌 오전 09:30 입장 권장',
-              cost: '성인 15~18€×2, 청소년 무료',
-              title: '캄피돌리오 언덕 & 카피톨리니 박물관 (로마 건국 늑대 청동상·포로 로마노 파노라마 뷰)',
-              detail: '미켈란젤로가 설계한 우아한 캄피돌리오 광장과 세계 최초의 공공 박물관에서 로마 건국 상징 \'카피톨리니 늑대상\' 및 포로 로마노 최고 전망대를 만납니다.',
-              transit: '도보 20~25분 또는 버스(40/64/70번) 이용',
-              tip: '12월 24일 성탄 이브에는 박물관이 14:00에 조기 마감하므로 오전 09:30 입장이 필수입니다!',
-              maps: [
-                { label: '카피톨리니 박물관', query: 'Capitoline Museums Rome' }
-              ]
-            },
-            {
-              time: '오후 (13:30~16:00)',
-              statusType: 'free',
-              statusText: '⛪ 시간층 & 조각 걸작',
-              cost: '산 클레멘테 지하 10€×2, 모세 상 성당 무료',
-              title: '산 클레멘테 대성당(3층 지하 유적) ➡️ 산 피에트로 인 빈콜리 성당(미켈란젤로 모세 상) ➡️ 숙소 휴식',
-              detail: '12세기 성당 아래 4세기 초기 교회와 1세기 로마 시대 유적이 3층 구조로 보존된 신비로운 지하 유적과 미켈란젤로의 살아 숨 쉬는 모세 조각상을 관람합니다.',
-              transit: '숙소 방향으로 이동하는 순차 도보 코스',
-              tip: '성탄 이브 저녁 성당 미사 준비로 오후 16:00경 출입이 제한되므로 16:00 전 관람을 마치고 숙소로 복귀해 휴식하세요.',
-              maps: [
-                { label: '산 클레멘테 대성당', query: 'Basilica di San Clemente Rome' },
-                { label: '산 피에트로 인 빈콜리 성당', query: 'San Pietro in Vincoli Rome' }
-              ]
-            },
-            {
-              time: '저녁 (18:30~)',
-              statusType: 'pending',
-              statusText: '⏳ 예약 진행 중',
-              cost: '3인 약 75~100€',
-              title: '성탄 이브 가족 만찬 (Cenone di Natale) - 숙소 도보 8분 몬티 지구 예약 레스토랑',
-              detail: '로마에서의 마지막 밤이자 크리스마스 이브를 기념하여 숙소 근처 아늑한 레스토랑에서 특별한 가족 저녁 식사를 즐깁니다.',
-              transit: '숙소에서 도보 8분 이동',
-              tip: '12월 24일 저녁에는 예약 없는 워크인 입장이 거의 불가능하며 대중교통도 일찍 종료되므로 숙소 도보권 예약 식당 이용이 가장 안전합니다.',
-              maps: [
-                { label: '몬티 지구 중심가', query: 'Via Urbana Monti Rome' }
-              ]
-            }
-          ]
-        },
-        {
-          id: 'day7',
-          dayLabel: 'Day 7 · 12월 25일 (금)',
-          theme: '성탄절 아침 귀국길',
-          intensity: '✈️ 공항 이동 & 귀국',
-          slots: [
-            {
-              time: '이른 아침 (06:30~07:45)',
-              statusType: 'free',
-              statusText: '🧳 체크아웃 & 이동',
-              cost: '공항철도 42€ (14€×3인)',
-              title: 'iQ Hotel 체크아웃 ➡️ 테르미니역 도보 7분 ➡️ 레오나르도 익스프레스(07:05 또는 07:20 탑승, 32분 소요) ➡️ FCO 공항 도착',
-              detail: '성탄절 당일 아침 여유 있게 공항철도를 이용해 피우미치노 공항 터미널로 이동합니다.',
-              transit: '도보 7분 + 레오나르도 익스프레스 직통(32분)',
-              tip: '크리스마스 당일(12/25)에도 공항철도 레오나르도 익스프레스는 정상 운행합니다. 전날 밤 짐 패킹과 여권·택스리펀 서류를 미리 정리해 두세요.',
-              maps: [
-                { label: '로마 테르미니역', query: 'Roma Termini Station' },
-                { label: '피우미치노 공항 T3', query: 'Fiumicino Airport Terminal 3' }
-              ]
-            },
-            {
-              time: '오전 (08:00~10:40)',
-              statusType: 'confirmed',
-              statusText: '✅ 항공 예매 완료',
-              cost: '항공권 예매 완료',
-              title: '피우미치노 공항(FCO) 핀에어 탑승 수속 & 출국 심사 ➡️ 로마 출발(10:40, 헬싱키 경유 인천행)',
-              detail: '수하물 위탁 및 출국 심사를 마치고 핀에어 항공편으로 헬싱키를 경유해 대한민국 인천으로 귀국합니다.',
-              transit: '핀에어 국제선 탑승 (10:40 출발)',
-              tip: '면세품 택스리펀(Global Blue / Planet)이 있는 경우 수하물 위탁 전 공항 내 키오스크/세관 스탬프를 먼저 받으세요.',
-              maps: [
-                { label: '피우미치노 공항', query: 'Leonardo da Vinci International Airport' }
-              ]
-            }
-          ]
-        }
-      ];
+      // DAY 2
+      {
+        day: 2,
+        dateLabel: "Day 2 · 12/20 (일)",
+        theme: "북부 전망 공원 & 실내 체험 박물관",
+        time: "오전 (09:30~12:00)",
+        status: "free",
+        statusText: "🌿 여유 출발 · 무료",
+        title: "보르게세 공원 산책 ➡️ 핀초 언덕 전망대 ➡️ 포폴로 광장",
+        desc: "보르게세 미술관 내부 관람 취소 후, 일요일 아침 가장 한적한 보르게세 공원 숲길 산책과 로마 시내가 한눈에 내려다보이는 핀초 언덕 전망대, 북쪽 관문 포폴로 광장을 여유롭게 둘러보는 힐링 코스.",
+        transit: "숙소(Repubblica역)에서 지하철 A선 탑승 ➡️ Flaminio역(3정거장 6분) 하차 후 도보 연계",
+        cost: "공원·전망대·광장 모두 무료 (지하철 3인 4.5€)",
+        tip: "미술관 오픈런 부담이 없어 09:30경 여유롭게 출발 가능! 핀초 언덕 테라스 인생샷 추천.",
+        mapQuery: "Terrazza del Pincio Rome"
+      },
+      {
+        day: 2,
+        dateLabel: "Day 2 · 12/20 (일)",
+        theme: "북부 전망 공원 & 실내 체험 박물관",
+        time: "오후 (12:30~17:30)",
+        status: "rec",
+        statusText: "⚙️ 실내 체험 권장",
+        title: "스페인 광장 ➡️ 점심 식사 ➡️ 모스트라 디 레오나르도 다빈치 박물관 ➡️ 숙소 조기 휴식",
+        desc: "포폴로 광장에서 스페인 광장으로 내려와 점심 식사 후, 일요일 오후 구시가지 쇼핑가 병목 인파를 피해 실내 체험형 박물관인 다빈치 박물관 관람 및 익일 나폴리 새벽 출발 대비 조기 복귀 휴식.",
+        transit: "포폴로 광장 ➡️ 스페인 광장(도보 10분) ➡️ 다빈치 박물관(도보 18분) ➡️ 40/64번 버스로 숙소 복귀",
+        cost: "다빈치 박물관 3인 약 34~38€, 점심 50~65€",
+        tip: "17:30경 숙소 복귀 후 테르미니역 Conad 마트에서 월요일 아침 나폴리행 기차 간식 사전 구매.",
+        mapQuery: "Mostra di Leonardo da Vinci Palazzo della Cancelleria Rome"
+      },
 
-      /* ----------------------------------------------------------------------
-         2. HERITAGE STORIES DATA (12 Key Sites grouped by 4 themes)
-         ---------------------------------------------------------------------- */
-      const STORIES_DATA = [
-        {
-          group: '고대 로마 (Ancient Rome)',
-          items: [
-            {
-              id: 'pantheon',
-              era: '서기 125년경 · 하드리아누스 황제',
-              name: '1. 판테온 (Pantheon)',
-              significance: '그리스어로 \'모든 신들을 위한 신전\'이라는 뜻이며, 착공 약 2,000년이 지난 지금까지도 기둥이나 철근 없이 버티고 있는 세계 최대 규모의 비보강 콘크리트 돔 건축물입니다.',
-              highlights: '천장 중앙의 지름 9m 원형 구멍 \'오쿨루스(Oculus)\'와 돔의 지름(43.3m)과 바닥에서 천장까지의 높이(43.3m)가 정확히 일치하는 완벽한 구(Sphere) 비례, 그리고 화가 라파엘로의 무덤을 꼭 확인하세요.',
-              question: '천장 구멍(오쿨루스)이 뻥 뚫려 있는데 비가 오면 판테온 안은 어떻게 될까? (힌트: 바닥의 미세한 경사와 22개의 배수 구멍을 찾아보자!)'
-            },
-            {
-              id: 'colosseum',
-              era: '서기 80년 · 플라비우스 왕조',
-              name: '2. 콜로세움 & 포로 로마노 (Colosseum & Roman Forum)',
-              significance: '최대 5만~8만 명의 관중을 수용했던 고대 로마 제국의 거대한 원형 경기장과, 제국의 정치·법률·종교·상업의 심장부였던 포로 로마노 유적입니다.',
-              highlights: '콜로세움 지하 검투사 대기실(히포게움) 구조, 아치형 외벽의 도리아·이오니아·코린트식 기둥 양식 변화, 포로 로마노 내 율리우스 카이사르 화장터와 티투스 개선문을 살펴보세요.',
-              question: '콜로세움에는 오늘날 대형 야구장이나 콘서트장처럼 수만 명이 15분 만에 빠져나갈 수 있는 특별한 설계 비밀이 숨어 있대. 출입구 아치 번호를 보면서 어떤 원리일지 추리해 볼까?'
-            },
-            {
-              id: 'capitoline',
-              era: '기원전 5세기 ~ 르네상스 개조',
-              name: '3. 카피톨리니 박물관 & 캄피돌리오 언덕',
-              significance: '로마의 7개 언덕 중 가장 신성시되던 언덕으로, 1471년 교황 식스토 4세가 청동 조각상을 시민들에게 기증하며 탄생한 세계 최초의 공공 박물관입니다.',
-              highlights: '미켈란젤로가 기하학적 별 모양 바닥 패턴으로 설계한 캄피돌리오 광장, 로마 건국 쌍둥이 로물루스와 레무스에게 젖을 먹이는 \'카피톨리니 늑대 청동상\', 지하 회랑에서 내려다보는 포로 로마노 파노라마 뷰!',
-              question: '늑대 젖을 먹고 자란 쌍둥이 형제 중 왜 동생 레무스가 아닌 형 로물루스의 이름이 도시 이름 \'로마(Roma)\'가 되었을까?'
-            }
-          ]
-        },
-        {
-          group: '바티칸 & 르네상스 (Vatican & Renaissance)',
-          items: [
-            {
-              id: 'vatican_museum',
-              era: '16세기 전성기 르네상스',
-              name: '4. 바티칸 박물관 & 시스티나 성당',
-              significance: '역대 교황들이 수집한 인류 예술사의 보고이자, 천재 예술가 미켈란젤로와 라파엘로가 동시대에 불꽃 튀는 예술 경쟁을 펼친 르네상스의 정점입니다.',
-              highlights: '라파엘로의 방 중 <아테네 학당>(플라톤과 아리스토텔레스, 그리고 그 속에 그려진 미켈란젤로와 라파엘로 자화상 찾기), 시스티나 성당 천장화 <천지창조>와 제단 벽화 <최후의 심판>.',
-              question: '라파엘로의 <아테네 학당> 그림 속에서 혼자 턱을 괴고 계단에 걸터앉아 있는 인물은 라이벌 미켈란젤로를 몰래 그려 넣은 거래. 그림 속에서 찾아볼 수 있을까?'
-            },
-            {
-              id: 'st_peters',
-              era: '1506년 ~ 1626년 완공',
-              name: '5. 성 베드로 대성당 (St. Peter\'s Basilica)',
-              significance: '예수의 수제자이자 초대 교황인 성 베드로의 무덤 위에 세워진 세계 최대 규모의 가톨릭 대성당입니다.',
-              highlights: '미켈란젤로가 24세의 나이에 조각한 유일한 서명작 <피에타>, 베르니니의 거대한 청동 천개(발다키노), 그리고 광장을 두 팔로 감싸 안는 284개의 도리아식 열주 회랑.',
-              question: '성 베드로 광장 바닥에 있는 특정 원형 표식(Centro del Colonnato) 위에 서서 기둥들을 바라보면 4줄로 늘어서 있던 기둥들이 어떻게 보일까?'
-            },
-            {
-              id: 'santa_maria_maggiore',
-              era: '5세기 창건 · 로마 4대 대성당',
-              name: '6. 산타 마리아 마조레 대성당',
-              significance: '성모 마리아에게 봉헌된 로마 최대의 성당으로, 한여름인 8월 5일 언덕에 눈이 내린 기적을 기념해 세워졌습니다.',
-              highlights: '신대륙 아메리카에서 처음 가져온 순금으로 장식한 화려한 격자 천장, 5세기 초기 기독교 모자이크, 아기 예수의 구유 나무 조각 유물, 그리고 조각가 베르니니의 소박한 무덤.',
-              question: '로마의 한여름 8월에 눈이 내렸다는 전설 때문에 매년 8월 5일이면 이 성당 천장에서 어떤 특별한 이벤트가 열릴까?'
-            }
-          ]
-        },
-        {
-          group: '바로크 로마 (Baroque Rome)',
-          items: [
-            {
-              id: 'trevi',
-              era: '1762년 완공 · 니콜라 살비 설계',
-              name: '7. 트레비 분수 (Trevi Fountain)',
-              significance: '고대 로마 시대 병사들에게 길을 안내해 주었던 \'처녀의 샘(Acqua Vergine)\' 수로의 종착점에 세워진 로마에서 가장 웅장한 바로크 양식 분수입니다.',
-              highlights: '중앙의 바다의 신 오케아노스와 거친 말·온순한 말을 이끄는 트리톤 조각상, 건물 벽면 전체가 거대한 무대처럼 연출된 극적인 바로크 조각미.',
-              question: '트레비 분수에서 오른손으로 동전을 쥐고 왼쪽 어깨 너머로 동전 1개, 2개, 3개를 던질 때마다 각각 어떤 소원이 이루어진다고 전해질까?'
-            },
-            {
-              id: 'navona',
-              era: '1세기 도미티아누스 경기장 터 · 17세기 개조',
-              name: '8. 나보나 광장 & 4대강 분수',
-              significance: '고대 로마의 전차·육상 경기장(스타디움) 외곽 관중석 터 위에 그대로 건물이 들어서면서 긴 타원형 모양이 유지된 로마에서 가장 아름다운 광장입니다.',
-              highlights: '베르니니가 설계한 <4대강 분수>(나일강·갠지스강·다뉴브강·라플라타강 의인화 조각)와 라이벌 보로미니가 설계한 바로 앞 <성 아녜스 성당> 사이의 흥미로운 건축 신경전 이야기!',
-              question: '나보나 광장의 길쭉한 타원형 모양은 원래 고대 로마 사람들이 어떤 스포츠 경기를 관람하던 경기장 트랙이었을까?'
-            },
-            {
-              id: 'borghese_popolo',
-              era: '17세기 귀족 정원 & 19세기 도시 설계',
-              name: '9. 보르게세 공원 & 핀초 언덕 · 포폴로 광장',
-              significance: '추기경 시피오네 보르게세의 개인 포도밭이었던 80헥타르 규모의 대정원과, 북쪽에서 로마로 들어오는 순례자들을 맞이했던 \'민중의 광장(포폴로)\'입니다.',
-              highlights: '핀초 언덕 테라스에서 내려다보는 포폴로 광장의 쌍둥이 성당과 바티칸 돔 일몰, 광장 한가운데 우뚝 솟은 기원전 13세기 이집트 람세스 2세 오벨리스크.',
-              question: '로마 시내 광장 곳곳에는 왜 이집트에서 온 뾰족한 돌기둥 \'오벨리스크\'가 세계에서 가장 많이 서 있을까?'
-            }
-          ]
-        },
-        {
-          group: '나폴리 역사 (History of Naples)',
-          items: [
-            {
-              id: 'spaccanapoli',
-              era: '기원전 6세기 그리스 식민도시 기원',
-              name: '10. 스파카 나폴리 & 산 그레고리오 아르메노',
-              significance: '\'나폴리를 가른다\'는 뜻의 스파카 나폴리는 고대 그리스인들이 설계한 격자형 도시 도로망이 2,500년 넘게 그대로 살아 숨 쉬는 유네스코 세계유산 구시가지입니다.',
-              highlights: '18세기부터 이어져 온 크리스마스 구유 인형(프레세페) 공방 거리에서 아기 예수 인형뿐 아니라 축구 선수, 유명 인사 미니어처 인형들을 구경하는 재미가 쏠쏠합니다.',
-              question: '나폴리 장인들의 크리스마스 구유 공방에는 왜 성경 속 인물뿐만 아니라 현대 축구 선수나 유명 가수 인형까지 함께 만들어 놓을까?'
-            },
-            {
-              id: 'sansevero',
-              era: '1753년 · 주세페 산마르티노 조각',
-              name: '11. 산세베로 예배당 (Cappella Sansevero)',
-              significance: '18세기 나폴리의 괴짜 과학자이자 연금술사였던 산세베로 공작 라이몬도 디 산그로가 가문의 예배당을 신비로운 예술 공간으로 꾸민 곳입니다.',
-              highlights: '단단한 대리석으로 조각했음에도 얇고 투명한 천 베일이 얼굴과 몸을 덮고 있는 것처럼 보이는 기적의 조각상 <베일에 싸인 그리스도(Cristo Velato)>.',
-              question: '대리석 돌을 깎아 만든 조각상인데 어떻게 정말 얇은 실크 베일을 덮어놓은 것처럼 투명하게 보일 수 있었을까?'
-            },
-            {
-              id: 'mann',
-              era: '1777년 설립 · 유럽 최고 고고학 박물관',
-              name: '12. 나폴리 국립 고고학 박물관 (MANN)',
-              significance: '서기 79년 베수비오 화산 폭발로 화산재 아래 타임캡슐처럼 보존된 폼페이와 헤르쿨라네움의 진품 유물들을 소장한 세계 최고의 고대 유물 박물관입니다.',
-              highlights: '수백만 개의 작은 색돌로 정교하게 표현한 <알렉산더 대왕 모자이크>, 폼페이 귀족 저택의 생생한 프레스코 벽화, 그리고 고대 로마인들의 일상 생활용품.',
-              question: '서기 79년 베수비오 화산 폭발은 당시 폼페이 시민들에게는 큰 비극이었지만, 역설적으로 오늘날 역사학자들에게는 어떤 선물을 남겨주었을까?'
-            }
-          ]
-        }
-      ];
+      // DAY 3
+      {
+        day: 3,
+        dateLabel: "Day 3 · 12/21 (월)",
+        theme: "나폴리 고속열차 당일치기 미식·역사",
+        time: "오전 (07:35~09:18)",
+        status: "done",
+        statusText: "✅ 08:05 열차 확정",
+        title: "숙소 로비 집결 ➡️ 테르미니역 도보 이동 ➡️ 나폴리 중앙역 고속열차 직통 이동",
+        desc: "07:35 iQ Hotel 로비 집결 후 테르미니역 도보 이동, 확정된 Frecciarossa 고속열차(08:05 출발 ➡️ 09:18 도착, 1시간 13분 소요)로 나폴리 신속 진입.",
+        transit: "iQ Hotel ➡️ 테르미니역 도보 7분 ➡️ Frecciarossa (08:05~09:18)",
+        cost: "고속열차 왕복 기예매 완료",
+        tip: "출발 15분 전 플랫폼 도착 대기. 원본 티켓 PDF는 가족 카톡방에서 미리 저장해 두세요.",
+        mapQuery: "Stazione di Napoli Centrale"
+      },
+      {
+        day: 3,
+        dateLabel: "Day 3 · 12/21 (월)",
+        theme: "나폴리 고속열차 당일치기 미식·역사",
+        time: "오전 (09:30~11:00)",
+        status: "free",
+        statusText: "🎄 성탄 장인 거리",
+        title: "스파카 나폴리(Spaccanapoli) 구시가지 도보 탐방 ➡️ 산 그레고리오 아르메노 거리",
+        desc: "나폴리 구도심을 직선으로 가르는 2,500년 역사의 골목 정취와 연말 성탄 구유 인형(프레세페) 수공예 장인 거리의 화려한 성탄 볼거리 감상.",
+        transit: "나폴리 중앙역 지하 Garibaldi역 ➡️ 지하철 1호선 Università 또는 Dante역 하차",
+        cost: "지하철 3인 4.5€",
+        tip: "12월 성탄 시즌 인파가 매우 붐비므로 가방은 앞으로 메고 가족 간 밀착 동행 필수!",
+        mapQuery: "Via San Gregorio Armeno Napoli"
+      },
+      {
+        day: 3,
+        dateLabel: "Day 3 · 12/21 (월)",
+        theme: "나폴리 고속열차 당일치기 미식·역사",
+        time: "점심 (11:00~12:30)",
+        status: "rec",
+        statusText: "🍕 11시 이전 오픈런",
+        title: "나폴리 정통 화덕 피자 점심 (다 미켈레 또는 소르빌로)",
+        desc: "1870년 개업한 세계 피자의 발상지에서 참나무 장작 화덕에 갓 구워낸 원조 마르게리타 & 마리나라 인생 피자 미식 체험.",
+        transit: "스파카 나폴리 골목에서 도보 5~10분",
+        cost: "화덕 피자·음료 3인 약 35~45€",
+        tip: "대기 줄이 매우 길므로 11:00 이전 도착 즉시 입구에서 번호표(Numero)부터 수령하세요.",
+        mapQuery: "L'Antica Pizzeria da Michele Napoli"
+      },
+      {
+        day: 3,
+        dateLabel: "Day 3 · 12/21 (월)",
+        theme: "나폴리 고속열차 당일치기 미식·역사",
+        time: "오후 (13:00~17:00)",
+        status: "rec",
+        statusText: "🏛️ 월요일 정상 개관",
+        title: "나폴리 국립 고고학 박물관(MANN) 관람 ➡️ 톨레도 아트역 & 스폴리아텔라 디저트",
+        desc: "월요일 정상 개관하는 MANN에서 폼페이 최후의 날 유적지 진품 모자이크(알렉산더 대왕)와 벽화 관람 후, 세계에서 가장 아름다운 지하철역 Toledo역 감상 및 톨레도 거리 전통 디저트 티타임.",
+        transit: "피자 거리 ➡️ MANN 도보 15분 ➡️ 지하철 1호선 Toledo역 하차 및 도보 산책",
+        cost: "MANN 성인 22€(미성년 할인/무료), 디저트 3인 15€",
+        tip: "MANN은 화요일 휴관이라 월요일 방문이 최적! 자녀 여권 지참 시 무료/할인 혜택 적용.",
+        mapQuery: "Museo Archeologico Nazionale di Napoli"
+      },
+      {
+        day: 3,
+        dateLabel: "Day 3 · 12/21 (월)",
+        theme: "나폴리 고속열차 당일치기 미식·역사",
+        time: "늦은 오후~저녁 (17:15~21:10)",
+        status: "done",
+        statusText: "✅ 19:40 복귀 열차",
+        title: "플레비시토 광장 & 바다 일몰 조망 ➡️ 나폴리 중앙역 복귀 (19:40발 ➡️ 20:55 로마 도착)",
+        desc: "톨레도 거리 끝 플레비시토 광장, 산 카를로 극장, 카스텔 누오보와 나폴리 만 바다 노을 조망 후 19:15까지 중앙역 도착 ➡️ 19:40 Frecciarossa 탑승해 20:55 로마 테르미니역 복귀.",
+        transit: "플레비시토 광장 ➡️ 지하철 1호선 Municipio역 ➡️ Garibaldi(중앙역) ➡️ 고속열차 ➡️ 숙소 도보 7분",
+        cost: "고속열차 기예매 완료, 간식·저녁 3인 45~60€",
+        tip: "19:15까지 나폴리 중앙역 플랫폼 도착 필수. 로마 복귀 후 숙소 도보 7분 안착 및 휴식.",
+        mapQuery: "Piazza del Plebiscito Napoli"
+      },
 
-      /* ----------------------------------------------------------------------
-         3. PACKING CHECKLIST DATA (Persisted in localStorage)
-         ---------------------------------------------------------------------- */
-      const PACKING_CATEGORIES = [
-        {
-          category: '🛂 필수 서류 · 결제 수단',
-          items: [
-            { id: 'doc_passport', text: '가족 3인 실물 여권 (콜로세움·바티칸·박물관 청소년 할인 대조 필수!)' },
-            { id: 'doc_tickets', text: '바티칸 투어·콜로세움·고속열차·항공 E-티켓 QR 캡처본 (오프라인 저장)' },
-            { id: 'doc_cards', text: '해외결제 비접촉(Tap & Go) 신용/체크카드 2장 이상 (로마 대중교통 태그용)' },
-            { id: 'doc_cash', text: '유로화 소액 현금 (약 100~150€, 10·20€ 지폐 및 화장실용 1·2€ 동전)' },
-            { id: 'doc_insurance', text: '해외 여행자보험 증서 사본 (모바일 저장)' }
-          ]
-        },
-        {
-          category: '🔌 전자기기 · 통신',
-          items: [
-            { id: 'elec_adapter', text: '유럽형 멀티 어댑터 (Type C / L, 220V 호환)' },
-            { id: 'elec_powerbank', text: '대용량 보조배터리 & 충전 케이블 (기내용 수하물에 보관!)' },
-            { id: 'elec_esim', text: '유럽 로밍 / eSIM 개통 확인 (구글 지도·기차 시간표 실시간 확인용)' }
-          ]
-        },
-        {
-          category: '🛡️ 안전 · 도난 방지 용품',
-          items: [
-            { id: 'safe_sling', text: '앞으로 멜 수 있는 지퍼형 크로스백 / 슬링백 (백팩 비추천)' },
-            { id: 'safe_strap', text: '스마트폰 손목/목걸이 스트랩 & 카라비너 (지퍼 잠금용)' },
-            { id: 'safe_pouch', text: '여권·비상금 분산 보관용 슬림 복대 파우치' }
-          ]
-        },
-        {
-          category: '👟 의류 · 신발 (12월 로마·나폴리 겨울 날씨 대비)',
-          items: [
-            { id: 'wear_shoes', text: '쿠션 좋은 편한 워킹화 / 운동화 (로마 돌바닥 \'산피에트리니\' 대비 필수!)' },
-            { id: 'wear_outer', text: '경량 패딩 또는 방풍 코트 (12월 평균 5~14°C, 아침·야경 산책 시 쌀쌀함)' },
-            { id: 'wear_layers', text: '겹쳐 입기 좋은 긴팔 티셔츠·니트 (실내 박물관·기차는 난방으로 따뜻함)' },
-            { id: 'wear_umbrella', text: '휴대용 3단 우산 & 접이식 장바구니 (마트 장보기용)' }
-          ]
-        },
-        {
-          category: '💊 상비약 · 위생 용품',
-          items: [
-            { id: 'med_foot', text: '휴족시간 · 쿨링 파스 (하루 1.5만 보 도보 여행 후 필수!)' },
-            { id: 'med_basic', text: '종합감기약 · 해열진통제 · 소화제 · 지사제 · 밴드' },
-            { id: 'med_tissue', text: '휴대용 물티슈 & 손소독제 · 립밤 (건조한 유럽 겨울 실내 대비)' }
-          ]
-        }
-      ];
+      // DAY 4
+      {
+        day: 4,
+        dateLabel: "Day 4 · 12/22 (화)",
+        theme: "바티칸 집중 투어 & 숙소 방향 일직선 귀가",
+        time: "오전 (08:00~12:30)",
+        status: "done",
+        statusText: "✅ 08:00 투어퍼즐 확정",
+        title: "바티칸 박물관 & 시스티나 소성당 & 성 베드로 대성당 가이드 투어 (투어퍼즐)",
+        desc: "08:00 바티칸 박물관 입구 맞은편 계단 아래 집결 ➡️ 천장화·최후의 심판 사전 설명 후 입장 ➡️ 성 베드로 대성당 설명 및 자유시간 후 12:00~13:00경 성 베드로 광장에서 투어 종료.",
+        tourRoute: "📍 <strong>투어퍼즐 상세 관람 동선:</strong> 가이드 미팅(08:00) ➡️ 박물관 입장 ➡️ 천장화·최후의 심판 사전 설명 ➡️ 솔방울 정원 ➡️ 팔각 정원(라오콘 군상) ➡️ 뮤즈의 방(토르소) ➡️ 원형의 방 ➡️ 그리스 십자의 방 ➡️ 촛대의 방(원반 던지는 사람) ➡️ 아라찌의 방 ➡️ 소비에스키의 방 ➡️ 성모 마리아의 방 ➡️ 라파엘로의 방(아테네 학당·성체의 논의) ➡️ 현대 미술관(생각하는 사람) ➡️ 시스티나 소성당(천지창조·최후의 심판) ➡️ 베드로 대성당(설명 및 자유시간) ➡️ 12:00~13:00 투어 종료",
+        transit: "숙소 앞 Repubblica역 지하철 A선 탑승(07:15경 출발 권장) ➡️ Ottaviano역 12분 직행 ➡️ 도보 8분",
+        cost: "투어 기예매 완료 (지하철 3인 4.5€)",
+        tip: "✅ 08:00 바티칸 박물관 입구 앞 길 건너편 계단 아래 미팅! 복장 규정(민소매·반바지 불가) 및 전원 실물 여권 필수.",
+        mapQuery: "Musei Vaticani Entrance Rome"
+      },
+      {
+        day: 4,
+        dateLabel: "Day 4 · 12/22 (화)",
+        theme: "바티칸 집중 투어 & 숙소 방향 일직선 귀가",
+        time: "점심 (12:30~14:00)",
+        status: "free",
+        statusText: "🍝 보르고 피오 미식",
+        title: "바티칸 인근 보르고 피오(Borgo Pio) 또는 프라티 지구 로컬 점심 식사",
+        desc: "성 베드로 광장 투어 종료 직후 도보 5분 거리의 한적한 보르고 피오 골목에서 오전 4시간 반 도보 관람 피로를 풀며 정통 로마 파스타·화덕 피자 점심 식사.",
+        transit: "성 베드로 광장에서 보르고 피오(Borgo Pio) 골목 도보 5분",
+        cost: "3인 점심 약 50~65€",
+        tip: "성 베드로 광장 바로 앞 관광객 호객 식당보다 보르고 피오 안쪽 골목 로컬 식당(오스테리아) 추천.",
+        mapQuery: "Borgo Pio Rome"
+      },
+      {
+        day: 4,
+        dateLabel: "Day 4 · 12/22 (화)",
+        theme: "바티칸 집중 투어 & 숙소 방향 일직선 귀가",
+        time: "오후 (14:00~17:00)",
+        status: "free",
+        statusText: "🏰 일직선 귀가 동선",
+        title: "화해의 길 & 산탄젤로 성(천사의 다리) ➡️ 40/64번 급행버스로 숙소 방향 복귀",
+        desc: "바티칸에서 숙소(동쪽)로 돌아오는 일직선 귀가 축을 따라 화해의 길 산책 및 산탄젤로 성 외관·천사의 다리 관람 후, 성 앞 정류장에서 40/64번 버스로 숙소 앞(Via Nazionale)까지 한 번에 복귀.",
+        transit: "성 베드로 광장 ➡️ 화해의 길 도보 10분 ➡️ 산탄젤로 성 ➡️ 성 앞 정류장 40/64번 버스 ➡️ 숙소 앞 하차(15~20분)",
+        cost: "산탄젤로 성 외관·다리 무료, 버스 3인 4.5€",
+        tip: "체력 여유가 남으면 버스 이동 중 베네치아 광장이나 비아 나치오날레 거리에 내려 가볍게 산책하며 숙소 복귀.",
+        mapQuery: "Castel Sant'Angelo Rome"
+      },
+      {
+        day: 4,
+        dateLabel: "Day 4 · 12/22 (화)",
+        theme: "바티칸 집중 투어 & 숙소 방향 일직선 귀가",
+        time: "저녁 (17:30~19:30)",
+        status: "free",
+        statusText: "🛌 숙소 인근 휴식",
+        title: "숙소 인근(레푸블리카 광장 / 비아 나치오날레) 가벼운 석식 및 조기 휴식",
+        desc: "이른 아침 07:15 출발과 대규모 박물관 관람 피로를 회복하기 위해 숙소 인근에서 편안히 저녁 식사 후 익일 콜로세움·포로 로마노 일정 대비 충분한 휴식.",
+        transit: "iQ Hotel 인근 도보 3~5분",
+        cost: "3인 저녁 약 45~60€",
+        tip: "다음 날(12/23) 09:30 콜로세움 입장을 위해 일찍 취침하여 컨디션 회복.",
+        mapQuery: "Piazza della Repubblica Rome"
+      },
 
-      const STORAGE_KEY = 'rome_naples_2026_checklist_v1';
+      // DAY 5
+      {
+        day: 5,
+        dateLabel: "Day 5 · 12/23 (수)",
+        theme: "고대 로마 정복 & 역사지구 보행 축",
+        time: "오전 (09:30~12:30)",
+        status: "done",
+        statusText: "✅ 09:30 입장 확정",
+        title: "고대 로마 제국 핵심 정복 (콜로세움 내부 ➡️ 팔라티노 언덕 ➡️ 포로 로마노)",
+        desc: "수요일 평일 오전 첫 타임(09:30) 확정 티켓으로 콜로세움 내부 관람 후 팔라티노 언덕과 포로 로마노 유적지를 순서대로 탐방.",
+        transit: "숙소에서 지하철 B선(Cavour역 ➡️ Colosseo역) 또는 도보 20분",
+        cost: "통합권 예매 완료 (성인 18€×2, 청소년 2€)",
+        tip: "✅ 09:30 입장 15~20분 전 도착 및 방문자 전원 실물 여권 필수 지참!",
+        mapQuery: "Colosseum Rome"
+      },
+      {
+        day: 5,
+        dateLabel: "Day 5 · 12/23 (수)",
+        theme: "고대 로마 정복 & 역사지구 보행 축",
+        time: "오후 (13:30~18:00)",
+        status: "rec",
+        statusText: "⛲ 평일 핵심 산책",
+        title: "조국의 제단(외관) ➡️ 트레비 분수 ➡️ 판테온 & 3대 카페 ➡️ 나보나 광장 크리스마스 마켓",
+        desc: "일요일 극심한 인파를 피해 평일 수요일 오후에 역사지구 핵심 보행 축(트레비 분수·판테온·타차도로/지올리띠·나보나 광장 성탄 마켓)을 한적하고 여유롭게 관람.",
+        transit: "포로 로마노 출구 ➡️ 베네치아 광장 ➡️ 트레비 분수(12분) ➡️ 판테온(7분) ➡️ 나보나 광장(5분) 평지 직선 산책",
+        cost: "판테온 성인 5€×2(청소년 무료), 카페·젤라또 3인 20~25€",
+        tip: "판테온 내부 입장은 온라인 사전 예매 권장. 나보나 광장 성탄 마켓에서 연말 분위기 만끽.",
+        mapQuery: "Pantheon Rome"
+      },
+      {
+        day: 5,
+        dateLabel: "Day 5 · 12/23 (수)",
+        theme: "고대 로마 정복 & 역사지구 보행 축",
+        time: "저녁 (18:00~20:30)",
+        status: "rec",
+        statusText: "🍷 트라스테베레 미식",
+        title: "트라스테베레 지구 골목 산책 및 정통 로마 저녁 식사 (다 엔조 알 29 등)",
+        desc: "나보나 광장에서 폰테 시스토 다리만 건너면 바로 이어지는 가장 로마다운 중세 골목 트라스테베레에서 로컬 파스타·소꼬리찜 저녁 만찬.",
+        transit: "나보나 광장 ➡️ 트라스테베레 도보 15분 / 귀가 시 H번 급행버스로 숙소 앞(Nazionale) 직행 복귀",
+        cost: "3인 저녁 80~100€, 귀가 버스 4.5€",
+        tip: "인기 식당(Da Enzo al 29)은 오픈 20~30분 전(18:30경) 도착 권장. 귀가 시 H번 버스로 환승 없이 숙소 앞 하차.",
+        mapQuery: "Rione Trastevere Rome"
+      },
 
-      /* ----------------------------------------------------------------------
-         4. STATE & HELPER FUNCTIONS
-         ---------------------------------------------------------------------- */
-      let activeTab = 'all';
-      let activeStoryFilter = 'all';
-      let checkedState = loadChecklistState();
+      // DAY 6
+      {
+        day: 6,
+        dateLabel: "Day 6 · 12/24 (목)",
+        theme: "성탄 이브 도심 밀착형 & 몬티 만찬",
+        time: "오전 (09:30~12:00)",
+        status: "rec",
+        statusText: "🐺 14시 조기 마감 대비",
+        title: "캄피돌리오 언덕 & 카피톨리니 박물관 관람 (Musei Capitolini)",
+        desc: "외곽 이동 부담을 없앤 성탄 이브 도심 핵심 코스! 세계 최초 공공 박물관에서 로마 건국 암늑대 청동상 진품과 타불라리움 회랑의 포로 로마노 파노라마 전경 감상.",
+        transit: "iQ Hotel에서 도보 약 20~25분 산책 또는 버스(40/64/70번) 이동",
+        cost: "성인 약 15~18€×2, 만 18세 미만 청소년 무료",
+        tip: "12/24 성탄 이브 단축 운영(14:00 마감) 대비 오전 09:30 첫 타임 입장 필수!",
+        mapQuery: "Musei Capitolini Rome"
+      },
+      {
+        day: 6,
+        dateLabel: "Day 6 · 12/24 (목)",
+        theme: "성탄 이브 도심 밀착형 & 몬티 만찬",
+        time: "오후 (13:30~16:00)",
+        status: "free",
+        statusText: "🕯️ 3층 지하 유적 탐험",
+        title: "산 클레멘테 대성당 (3층 지하 유적) ➡️ 산 피에트로 인 빈콜리 성당 ➡️ 숙소 휴식",
+        desc: "성탄 이브 오후 대중교통 단축에 대비해 숙소(몬티 지구) 방향으로 걸어오며 1세기 로마 주택~4세기 초기 기독교 3층 지하 유적과 미켈란젤로의 '뿔 달린 모세 상'을 감상.",
+        transit: "캄피돌리오 ➡️ 산 클레멘테(도보 18분) ➡️ 산 피에트로 인 빈콜리(도보 12분) ➡️ 숙소(도보 10분)",
+        cost: "산 클레멘테 지하 유적 성인 10€×2(청소년 할인), 모세 상 성당 무료",
+        tip: "성탄 이브 미사 준비 전(16:00 이전) 성당 관람을 마치고 숙소로 복귀해 저녁 만찬 전 휴식.",
+        mapQuery: "Basilica di San Clemente Rome"
+      },
+      {
+        day: 6,
+        dateLabel: "Day 6 · 12/24 (목)",
+        theme: "성탄 이브 도심 밀착형 & 몬티 만찬",
+        time: "저녁 (18:30~21:00)",
+        status: "rec",
+        statusText: "🎄 성탄 이브 예약 필수",
+        title: "성탄 이브 가족 만찬 (Cenone di Natale) - 숙소 인근 몬티 지구 예약 레스토랑",
+        desc: "성탄 이브 밤 대중교통 감축 운행 및 식당 휴무를 고려해 숙소 도보 8분 거리 몬티 지구 노포(La Taverna dei Fori Imperiali 등)에서 안전한 크리스마스 이브 가족 만찬.",
+        transit: "iQ Hotel에서 몬티 지구 도보 왕복 7~8분",
+        cost: "3인 단품 75~100€ (특선 코스 150~240€)",
+        tip: "12/24 저녁은 사전 예약 없이는 식사가 불가하므로 TheFork 또는 식당 직접 문의로 예약 확정 필수!",
+        mapQuery: "La Taverna dei Fori Imperiali Rome"
+      },
 
-      function loadChecklistState() {
-        try {
-          const saved = localStorage.getItem(STORAGE_KEY);
-          return saved ? JSON.parse(saved) : {};
-        } catch (e) {
-          return {};
-        }
+      // DAY 7
+      {
+        day: 7,
+        dateLabel: "Day 7 · 12/25 (금)",
+        theme: "성탄절 아침 안전 귀국길",
+        time: "이른 아침 (06:30~07:45)",
+        status: "free",
+        statusText: "🚄 07:05/07:20 열차",
+        title: "iQ Hotel 체크아웃 ➡️ 테르미니역 도보 이동 ➡️ 레오나르도 익스프레스 공항철도 탑승",
+        desc: "10:40 귀국 항공편 탑승을 위해 이른 아침 체크아웃 후 테르미니역 24번 플랫폼에서 공항철도 직통(32분)으로 FCO 공항 신속 이동.",
+        transit: "iQ Hotel ➡️ 테르미니역 도보 7분 ➡️ 공항철도(07:05 또는 07:20 탑승, 32분 소요)",
+        cost: "공항철도 편도 42€ (14€×3인)",
+        tip: "성탄절 당일 공항 혼잡 대비 최소 출발 2.5~3시간 전(07:40~08:00) 공항 도착 필수!",
+        mapQuery: "Roma Termini Railway Station"
+      },
+      {
+        day: 7,
+        dateLabel: "Day 7 · 12/25 (금)",
+        theme: "성탄절 아침 안전 귀국길",
+        time: "오전 (08:00~10:40)",
+        status: "done",
+        statusText: "✈️ 10:40 귀국편 확정",
+        title: "피우미치노 공항(FCO) 핀에어 탑승 수속 & 출국 심사 ➡️ 로마 출발 (헬싱키 경유 인천행)",
+        desc: "핀에어(AY1762) 탑승 수속, 위탁 수하물 부치기, 택스리펀 및 보안 검색 통과 후 10:40 로마 출발 ➡️ 15:10 헬싱키 도착 및 환승 귀국.",
+        transit: "FCO 터미널 탑승 게이트 이동",
+        cost: "귀국 항공권 기예매 완료",
+        tip: "성탄절 피크 시즌 보안 검색 대기 시간을 감안해 수속 즉시 게이트로 이동하세요.",
+        mapQuery: "Fiumicino Airport Rome"
       }
+    ];
 
-      function saveChecklistState(state) {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-        } catch (e) {
-          // Ignore storage quota errors in restricted modes
-        }
+    const bookingData = [
+      {
+        title: "바티칸 박물관 & 시스티나 성당 가이드 투어 (투어퍼즐)",
+        date: "12/22 (화) 08:00 미팅 ~ 12:30경 투어 종료",
+        status: "done",
+        statusLabel: "✅ 예매 완료",
+        platform: "투어퍼즐 (공인 현지 가이드 투어 / 입장권 포함)",
+        note: "미팅: 오전 08:00 바티칸 박물관 입구 앞 길 건너편 계단 아래. 성 베드로 대성당까지 직통 연결 후 광장 해산. 전원 실물 여권 & 복장 규정 필수."
+      },
+      {
+        title: "콜로세움 · 포로 로마노 · 팔라티노 통합권",
+        date: "12/23 (수) 09:30 타임",
+        status: "done",
+        statusLabel: "✅ 예매 완료",
+        platform: "Ticketing Colosseo (공식 예매처)",
+        note: "12/23(수) 09:30 입장 확정 (성인 18€×2, 청소년 2€). 입장 15~20분 전 도착 및 방문자 전원 여권상 영문 실명·실물 여권 대조 필수."
+      },
+      {
+        title: "로마 ⇄ 나폴리 고속열차 왕복 티켓 (Frecciarossa)",
+        date: "12/21 (월) 08:05발 / 19:40복귀",
+        status: "done",
+        statusLabel: "✅ 예매 완료",
+        platform: "Trenitalia Frecciarossa",
+        note: "가는편: 08:05 Roma Termini ➡️ 09:18 Napoli Centrale / 오는편: 19:40 Napoli ➡️ 20:55 Termini. (보안상 티켓 원본 PDF는 가족 단톡방에서 보관)"
+      },
+      {
+        title: "성탄 이브 디너 레스토랑 (Cenone di Natale)",
+        date: "12/24 (목) 18:30~",
+        status: "rec",
+        statusLabel: "⏳ 예약 필요 (필수)",
+        platform: "TheFork 앱 또는 레스토랑 직접 문의",
+        note: "12/24 저녁은 대부분 휴무 또는 사전 예약자만 입장 가능. 숙소 도보 8분 몬티 지구 노포(La Taverna dei Fori Imperiali 등)로 사전 예약 권장."
+      },
+      {
+        title: "카피톨리니 박물관 (Musei Capitolini) 입장권",
+        date: "12/24 (목) 09:30 타임",
+        status: "rec",
+        statusLabel: "📌 사전 예매 권장",
+        platform: "museicapitolini.org (공식 사이트)",
+        note: "12/24 성탄 이브 14:00 조기 마감 대비 오전 09:30 타임 사전 예매 권장 (성인 15~18€×2, 만 18세 미만 무료)."
+      },
+      {
+        title: "판테온 내부 관람 티켓",
+        date: "12/23 (수) 오후",
+        status: "rec",
+        statusLabel: "📌 사전 예매 권장",
+        platform: "Musei Italiani 공식 플랫폼",
+        note: "성인 5€×2, 청소년 무료. 현장 매표소 대기 줄 방지를 위해 온라인 사전 티켓팅 추천."
+      },
+      {
+        title: "모스트라 디 레오나르도 다빈치 박물관 입장권",
+        date: "12/20 (일) 오후 (14:00~)",
+        status: "free",
+        statusLabel: "선택 (현장/온라인)",
+        platform: "mostraco.com 또는 현장 발권",
+        note: "팔라초 델라 칸첼레리아 내부 위치. 성인 12~14€×2, 학생 10€."
+      },
+      {
+        title: "피우미치노 공항철도 (레오나르도 익스프레스 왕복)",
+        date: "12/19 11시대 / 12/25 07:05 or 07:20",
+        status: "free",
+        statusLabel: "현장 발권 가능",
+        platform: "Trenitalia 앱 또는 공항/역 무인발권기",
+        note: "비좌석제 급행열차(편도 14€/인, 32분 소요). 12/25 귀국일에는 반드시 07:05 또는 07:20 열차 탑승 필수."
+      },
+      {
+        title: "보르게세 미술관 관람 티켓 (12/20 오전)",
+        date: "12/20 (일) 09:00 타임",
+        status: "cancelled",
+        statusLabel: "❌ 취소 (일정 제외)",
+        platform: "TicketOne",
+        note: "공식 예매 매진으로 취소하고 보르게세 공원 산책 & 핀초 언덕 전망대 무료 코스로 전환 완료."
       }
+    ];
 
-      function showToast(message) {
-        const toast = document.getElementById('toastMsg');
-        toast.textContent = message;
-        toast.classList.add('show');
-        clearTimeout(window.__toastTimer);
-        window.__toastTimer = setTimeout(() => {
-          toast.classList.remove('show');
-        }, 2600);
+    const storyData = [
+      {
+        theme: "고대 로마 제국의 심장",
+        day: "Day 5",
+        title: "콜로세움 & 포로 로마노",
+        sub: "Colosseo & Foro Romano (서기 80년 완공)",
+        background: "콜로세움(플라비우스 원형극장)은 최대 7만 명을 수용하던 고대 로마 엔터테인먼트의 정점이며, 포로 로마노는 천년 제국의 정치·사법·상업·종교가 작동하던 세계의 심장이자 공화정의 중심 무대입니다.",
+        highlight: "콜로세움 지하(아포게움)의 맹수 승강 엘리베이터 구조와 포로 로마노의 카이사르 화장 제단, 로마 원로원(쿠리아), 티투스·셉티미우스 세베루스 개선문 부조를 직접 확인해 보세요.",
+        question: "💬 가족 대화 질문: 로마 황제들은 왜 막대한 국가 재정을 들여 시민들에게 무료 검투사 경기와 빵을 베풀었을까?"
+      },
+      {
+        theme: "고대 로마 제국의 심장",
+        day: "Day 5",
+        title: "판테온 (Pantheon)",
+        sub: "기원전 27년 건립 / 서기 125년 하드리아누스 재건",
+        background: "'모든 신을 위한 신전'으로 시작해 7세기 가톨릭 성당으로 축성되면서 2천 년간 원형을 보존한 기적의 건축물입니다. 철근 없이 화산재 콘크리트만으로 지은 지름 43.3m 돔은 근대 이전 세계 최대 규모입니다.",
+        highlight: "천장 중앙 직경 9m의 둥근 구멍(오쿨루스)은 유일한 채광창이자 해시계 역할을 합니다. 비가 쏟아져도 상승 기류와 바닥의 22개 배수 구멍 덕분에 물이 고이지 않으며, 거장 라파엘로의 무덤이 안치되어 있습니다.",
+        question: "💬 가족 대화 질문: 2천 년 전 고대 로마인들은 철근도 크레인도 없이 어떻게 이 거대한 콘크리트 돔을 무너지지 않게 올렸을까?"
+      },
+      {
+        theme: "고대 로마 제국의 심장",
+        day: "Day 6",
+        title: "카피톨리니 박물관 & 캄피돌리오 언덕",
+        sub: "1471년 설립 세계 최초의 공공 박물관",
+        background: "1471년 교황 식스토 4세가 로마 시민들에게 고대 청동상을 기증하며 탄생한 세계 최초의 공공 박물관이자, 미켈란젤로가 기하학적 착시 효과를 활용해 설계한 르네상스 광장입니다.",
+        highlight: "로마 건국 신화의 쌍둥이(로물루스와 레무스)에게 젖을 먹이는 '카피톨리노 암늑대 청동상' 진품과 '마르쿠스 아우렐리우스 황제 기마상' 진품, 그리고 지하 회랑(타불라리움) 창문 너머 포로 로마노 전경을 감상하세요.",
+        question: "💬 가족 대화 질문: 소수 귀족만 즐기던 예술품을 시민 모두에게 공개한 '세계 최초 공공 박물관'은 당시 시민들에게 어떤 의미였을까?"
+      },
+      {
+        theme: "바티칸 & 르네상스",
+        day: "Day 4",
+        title: "바티칸 박물관 & 시스티나 소성당",
+        sub: "1506년 개관 / 미켈란젤로 & 라파엘로 걸작",
+        background: "역대 교황들이 수집한 고대 그리스·로마 조각(라오콘 군상, 토르소)부터 르네상스 회화의 정점이 집대성된 인류 문화유산의 보고입니다. 시스티나 소성당은 새 교황을 선출하는 콘클라베의 현장이기도 합니다.",
+        highlight: "라파엘로의 방 '아테네 학당' 속 철학자들, 그리고 미켈란젤로가 4년간 홀로 그린 천장화(천지창조)와 '최후의 심판' 속 미켈란젤로 자신의 벗겨진 살가죽 자화상을 찾아보세요.",
+        question: "💬 가족 대화 질문: 스스로를 조각가라 부르던 미켈란젤로는 왜 허리와 목이 꺾이는 고통을 견디며 4년간 혼자 천장화를 완성했을까?"
+      },
+      {
+        theme: "바티칸 & 르네상스",
+        day: "Day 4",
+        title: "성 베드로 대성당",
+        sub: "1506~1626년 건립 / 세계 최대 가톨릭 총본산",
+        background: "예수의 수제자 사도 베드로의 순교지 위에 세워진 전 세계 가톨릭교회의 총본산으로, 브라만테·미켈란젤로·베르니니 등 당대 최고 거장들이 120년에 걸쳐 완성한 건축·조각의 극치입니다.",
+        highlight: "입구 오른쪽 24세 미켈란젤로의 유일한 서명작 '피에타'의 섬세한 옷주름과, 중앙 제대 위 베르니니가 제작한 29m 높이의 청동 발다키노(천개)를 감상하세요.",
+        question: "💬 가족 대화 질문: 죽은 아들을 안고 있는 성모 마리아의 얼굴이 슬픔 속에서도 왜 그토록 평온하고 젊은 모습으로 조각되었을까?"
+      },
+      {
+        theme: "바티칸 & 르네상스",
+        day: "Day 1",
+        title: "산타 마리아 마조레 대성당",
+        sub: "서기 432년 건립 / 로마 4대 교황청 대성당",
+        background: "한여름 8월 5일 아침 에스퀼리노 언덕에 눈이 내린 기적의 전설('하얀 눈의 기적')을 간직한 성당으로, 5세기 초기 기독교 황금 모자이크가 원형 그대로 보존되어 있습니다.",
+        highlight: "중앙 제대 아래 지하 성소에 모셔진 아기 예수 탄생 구유 목재 파편(Sacra Culla)과 콜럼버스가 아메리카 신대륙에서 가져온 첫 금으로 도금한 화려한 격자 천장을 주목하세요.",
+        question: "💬 가족 대화 질문: 1,600년 전 만들어진 모자이크와 신대륙의 첫 황금이 한 성당 안에 공존한다는 것은 어떤 역사적 의미가 있을까?"
+      },
+      {
+        theme: "바로크 로마의 극치",
+        day: "Day 5",
+        title: "트레비 분수 (Fontana di Trevi)",
+        sub: "1762년 완성 / 고대 수로 아쿠아 비르고 종착점",
+        background: "기원전 19년 로마 병사들에게 샘물을 알려준 처녀의 전설을 지닌 고대 수로 '아쿠아 비르고(Aqua Virgo)'의 종착점에 폴리 궁전 벽면 전체를 무대로 삼아 세운 바로크 최고의 걸작 분수입니다.",
+        highlight: "조개마차를 탄 바다의 신 오케아노스와 거친 바다·잔잔한 바다를 상징하는 두 트리톤 조각을 감상하고, 오른손 동전을 왼쪽 어깨너머로 던지며 로마 재방문을 기원해 보세요.",
+        question: "💬 가족 대화 질문: 고대 로마의 상수도 토목 기술과 18세기 바로크 조각 예술이 만나 어떻게 도시 전체를 거대한 야외 극장으로 만들었을까?"
+      },
+      {
+        theme: "바로크 로마의 극치",
+        day: "Day 5",
+        title: "나보나 광장 & 4대강 분수",
+        sub: "1651년 완성 / 베르니니 vs 보로미니 라이벌 무대",
+        background: "1세기 도미티아누스 황제의 고대 전차 경기장(Stadium) 트랙 형태를 그대로 간직한 타원형 광장으로, 바로크 예술의 두 천재 라이벌 베르니니와 보로미니가 건축과 조각으로 맞붙은 역사의 현장입니다.",
+        highlight: "베르니니의 '4대강 분수'(나일강·갠지스강·다뉴브강·라플라타강 의인화) 조각들이 맞은편 보로미니의 성 아녜스 성당이 무너질까 봐 손을 내밀고 얼굴을 가린 유쾌한 일화를 직접 확인해 보세요.",
+        question: "💬 가족 대화 질문: 라이벌이었던 베르니니와 보로미니의 치열한 경쟁심은 로마 예술 발전에 어떤 영향을 주었을까?"
+      },
+      {
+        theme: "바로크 로마의 극치",
+        day: "Day 2",
+        title: "스페인 광장 & 핀초 언덕 전망대",
+        sub: "1725년 스페인 계단 완공 / 로마 최고의 전망 테라스",
+        background: "프랑스 외교관의 기부와 교황청 후원으로 성삼위일체 성당과 스페인 광장을 잇는 135개 곡선 계단이 완성되었습니다. 바로 위 핀초 언덕은 19세기 건축가 발라디에가 설계한 로마 최초의 공공 전망 공원입니다.",
+        highlight: "스페인 계단 아래 난파선 모양의 '바르카차 분수'(1598년 테베레강 대홍수 때 배가 떠밀려온 실화 모티브)를 감상한 뒤, 핀초 언덕 테라스에서 포폴로 광장과 성 베드로 돔 전망을 즐겨보세요.",
+        question: "💬 가족 대화 질문: 베르니니 부자는 왜 아름다운 분수에 온전한 배 대신 물에 가라앉는 '난파선' 형태를 조각했을까?"
+      },
+      {
+        theme: "나폴리 & 남부 역사",
+        day: "Day 3",
+        title: "스파카 나폴리 & 산 그레고리오 아르메노",
+        sub: "기원전 5세기 고대 그리스 도시 계획 도로",
+        background: "기원전 5세기 고대 그리스인들이 세운 '네아폴리스(새로운 도시)'의 동서 주도로가 2,500년 동안 단 한 번도 끊이지 않고 이어져 나폴리 구도심을 칼로 자른 듯 반으로 가르는 심장부입니다.",
+        highlight: "좁은 골목 위로 빨래가 펄럭이는 활기찬 풍경과, 300년 가업으로 성탄 구유 인형(프레세페)을 빚는 장인들의 수공예 공방 거리를 걸어보세요.",
+        question: "💬 가족 대화 질문: 2,500년 전 고대 그리스인들이 닦아놓은 길 위에서 오늘날 사람들이 여전히 빨래를 널고 피자를 굽는 풍경은 어떤 느낌일까?"
+      },
+      {
+        theme: "나폴리 & 남부 역사",
+        day: "Day 3",
+        title: "나폴리 국립 고고학 박물관 (MANN)",
+        sub: "1777년 설립 / 폼페이 유적 진품 보고",
+        background: "서기 79년 베수비오 화산 폭발로 하루아침에 타임캡슐처럼 묻혔던 폼페이와 헤르쿨라네움 유적지에서 발굴된 진품 벽화·모자이크·조각을 보관한 세계 최고 수준의 고전 고고학 박물관입니다.",
+        highlight: "수만 개의 천연석 조각으로 알렉산더 대왕과 페르시아 다리우스 3세의 결전을 묘사한 초대형 '알렉산더 모자이크' 진품의 생생한 눈빛과 거대한 파르네세 헤라클레스 상을 꼭 감상하세요.",
+        question: "💬 가족 대화 질문: 2천 년 전 화산재에 묻혀 사라진 한 도시의 일상과 예술이 현대의 우리에게 온전히 전해진 역사적 의미는 무엇일까?"
+      },
+      {
+        theme: "나폴리 & 남부 역사",
+        day: "Day 3",
+        title: "산세베로 예배당 (선택/예비 명소)",
+        sub: "18세기 중반 재건 / 베일을 벗은 예수 조각",
+        background: "괴짜 과학자이자 연금술사로 불렸던 산세베로 공작 라이몬도가 가문의 묘당을 신비주의와 계몽주의 철학으로 재해석하여 대리석 조각 예술의 한계를 시험한 공간입니다.",
+        highlight: "주세페 산마르티노의 '베일을 벗은 예수'는 얇은 젖은 천이 예수의 얼굴과 몸을 덮고 있는 모습을 오직 하나의 대리석 덩어리로 조각해 연금술로 굳힌 천이라는 전설까지 낳았습니다.",
+        question: "💬 가족 대화 질문: 조각가가 차갑고 단단한 돌로 투명한 베일의 질감을 창조해 냈을 때 사람들은 왜 그것을 '마법'이라고 불렀을까?"
       }
+    ];
 
-      function copyTextToClipboard(text, successMsg) {
-        try {
-          const tempInput = document.createElement('textarea');
-          tempInput.value = text;
-          tempInput.style.position = 'fixed';
-          tempInput.style.opacity = '0';
-          document.body.appendChild(tempInput);
-          tempInput.select();
-          document.execCommand('copy');
-          document.body.removeChild(tempInput);
-          showToast(successMsg || '클립보드에 복사되었습니다!');
-        } catch (err) {
-          showToast('주소: ' + text);
-        }
+    const checklistGroups = [
+      {
+        group: "📄 필수 서류 & 결제 수단",
+        items: [
+          { id: "doc1", title: "가족 3인 실물 여권 (유효기간 6개월 이상)", sub: "콜로세움·바티칸 투어·박물관 청소년 할인 및 체크인 시 전원 실물 여권 필수" },
+          { id: "doc2", title: "항공권 E-티켓 · 호텔 바우처 · 열차/투어 바코드 저장", sub: "오프라인 열람 가능하도록 스마트폰 사진첩 & 가족 카톡방에 PDF 저장" },
+          { id: "doc3", title: "해외 결제 전용 카드 (트래블월렛 / 트래블로그)", sub: "버스·지하철 Tap & Go 탑승용으로 인당 1장씩 개별 소지 권장" },
+          { id: "doc4", title: "유로화 비상 현금 (5€·10€·20€ 소액권 위주)", sub: "총 150~200€ 환전, 공중화장실·동전 던지기용 1€·2€ 동전 분리 보관" },
+          { id: "doc5", title: "해외 여행자보험 가입 증서", sub: "소매치기 휴대품 손해 및 현지 의료비 보장 확인" }
+        ]
+      },
+      {
+        group: "🛡️ 안전 & 소매치기 예방 장비",
+        items: [
+          { id: "sec1", title: "도난방지 슬링백 / 크로스백 (2~3개)", sub: "지퍼 잠금 고리형, 패딩/외투 안쪽에 밀착 착용" },
+          { id: "sec2", title: "스마트폰 분실·낙하 방지 스트랩 (3개)", sub: "인파 밀집 지역 사진 촬영 중 날치기 및 돌바닥 낙하 파손 방지" },
+          { id: "sec3", title: "캐리어 와이어 자물쇠 (TSA 다이얼식)", sub: "기차 이동 및 호텔 짐 보관 시 캐리어 잠금용" }
+        ]
+      },
+      {
+        group: "🔌 전자기기 & 통신",
+        items: [
+          { id: "ele1", title: "유럽 통합 데이터 eSIM / USIM (3회선)", sub: "구글 지도·번역기 상시 사용, 한국 출발 전 QR 사전 등록 권장" },
+          { id: "ele2", title: "이탈리아 호환 멀티 어댑터 (Type C/L 4.0mm 핀 2개)", sub: "구형 Type L 3구 콘센트 호환용 유럽형 어댑터 필수" },
+          { id: "ele3", title: "고속 멀티 USB-C 충전기 (GaN 65W 이상)", sub: "호텔 객실 콘센트 부족 대비 폰 3대·보조배터리 동시 충전" },
+          { id: "ele4", title: "대용량 보조배터리 (10,000~20,000mAh, 기내 반입)", sub: "위탁 수하물 절대 금지! 반드시 기내 배낭에 소지" }
+        ]
+      },
+      {
+        group: "👟 의류 · 신발 · 상비약 · 생활편의",
+        items: [
+          { id: "lif1", title: "쿠션감 좋은 워킹화 / 러닝화 (길들인 신발)", sub: "로마 울퉁불퉁한 산피에트리노 돌바닥 보행 피로 방어 핵심" },
+          { id: "lif2", title: "경량 패딩 & 겹쳐 입을 수 있는 레이어드 의류", sub: "12월 로마 낮 13도 / 아침·저녁 5도 일교차 및 실내외 온도차 대비" },
+          { id: "lif3", title: "3단 초경량 접이식 우산 (2~3개)", sub: "12월 지중해성 간헐적 겨울비 대비 가방 상시 휴대" },
+          { id: "lif4", title: "휴족시간(풋 릴렉스 패치) & 소염진통 파스", sub: "하루 1.5~2만 보 강행군 후 매일 밤 종아리·발바닥 회복용" },
+          { id: "lif5", title: "여행용 종합 상비약 세트 (진통제·소화제·지사제·감기약)", sub: "현지 약국 휴무 대비 및 중학생 복용량 사전 체크" },
+          { id: "lif6", title: "휴대용 살균 물티슈 & 접이식 장바구니(에코백)", sub: "식당 물티슈 미제공 및 마트 장보기·박물관 외투 보관용" }
+        ]
       }
+    ];
 
-      function getStatusBadgeClass(type) {
-        switch (type) {
-          case 'confirmed': return 'status-confirmed';
-          case 'recommended': return 'status-recommended';
-          case 'pending': return 'status-pending';
-          default: return 'status-free';
-        }
-      }
+    /* Render Schedule */
+    function renderSchedule(dayFilter = 'all') {
+      const container = document.getElementById('scheduleList');
+      const banner = document.getElementById('tripSummaryBanner');
+      banner.style.display = (dayFilter === 'all') ? 'block' : 'none';
 
-      function buildMapsUrl(query) {
-        return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
-      }
+      const filtered = dayFilter === 'all'
+        ? scheduleData
+        : scheduleData.filter(item => String(item.day) === String(dayFilter));
 
-      /* ----------------------------------------------------------------------
-         5. VIEW RENDERERS
-         ---------------------------------------------------------------------- */
-      function renderItineraryView(filterDayId) {
-        const daysToRender = filterDayId === 'all'
-          ? ITINERARY_DATA
-          : ITINERARY_DATA.filter(d => d.id === filterDayId);
+      let html = '';
+      let currentDay = null;
 
-        return daysToRender.map(day => {
-          const slotsHtml = day.slots.map(slot => {
-            const mapsHtml = (slot.maps && slot.maps.length > 0)
-              ? `<div class="maps-btn-group">
-                  ${slot.maps.map(m => `
-                    <a href="${buildMapsUrl(m.query)}" target="_blank" rel="noopener noreferrer" class="btn-map-link">
-                      📍 구글 지도 보기 · ${m.label}
-                    </a>
-                  `).join('')}
-                </div>`
-              : '';
-
-            return `
-              <article class="slot-card">
-                <div class="slot-meta-row">
-                  <span class="badge-time">${slot.time}</span>
-                  <span class="badge-status ${getStatusBadgeClass(slot.statusType)}">${slot.statusText}</span>
-                  ${slot.cost ? `<span class="badge-cost">💶 ${slot.cost}</span>` : ''}
-                </div>
-                <h3 class="slot-title">${slot.title}</h3>
-                <div class="slot-detail-row">
-                  <span class="slot-detail-label">📌 일정 포인트:</span>
-                  <span>${slot.detail}</span>
-                </div>
-                ${slot.transit ? `
-                  <div class="slot-detail-row">
-                    <span class="slot-detail-label">🚇 이동 수단:</span>
-                    <span>${slot.transit}</span>
-                  </div>
-                ` : ''}
-                ${slot.tip ? `
-                  <div class="family-tip-box">
-                    <strong>💡 가족 실전 팁:</strong> ${slot.tip}
-                  </div>
-                ` : ''}
-                ${mapsHtml}
-              </article>
-            `;
-          }).join('');
-
-          return `
-            <section class="day-section" id="section-${day.id}">
-              <div class="day-header-card">
-                <div class="day-header-top">
-                  <span class="day-date-badge">${day.dayLabel}</span>
-                  <span class="intensity-badge">${day.intensity}</span>
-                </div>
-                <h2 class="day-theme-title">${day.theme}</h2>
-              </div>
-              <div class="slot-list">
-                ${slotsHtml}
-              </div>
-            </section>
+      filtered.forEach(item => {
+        if (item.day !== currentDay) {
+          currentDay = item.day;
+          html += `
+            <div class="day-header">
+              <span class="day-badge">${item.dateLabel}</span>
+              <span class="day-theme">${item.theme}</span>
+            </div>
           `;
-        }).join('');
-      }
+        }
 
-      function renderReservationsView() {
-        return `
-          <section>
-            <h2 class="section-heading">🏨 베이스캠프 숙소 정보</h2>
-            <div class="hotel-hero-card" id="hotelCardAnchor">
-              <span class="hotel-badge">6박 연박 숙소 (12/19 ~ 12/25)</span>
-              <h3 class="hotel-name">iQ Hotel Roma</h3>
-              <p class="hotel-address-text">📍 Via Firenze 8, 00184 Roma RM, Italy · ☎️ +39 06 488 0465</p>
-              
-              <div class="hotel-grid-info">
-                <div><strong>체크인:</strong> 12/19(토) 14:00 (오전 짐 보관 가능)</div>
-                <div><strong>체크아웃:</strong> 12/25(금) 06:30</div>
-                <div><strong>교통 접근성:</strong> 테르미니역 1번 플랫폼 방면 도보 7분</div>
-                <div><strong>주변 환경:</strong> 지하철 A선 Repubblica역 도보 3분 · 몬티 지구 도보 7분</div>
-              </div>
+        const statusClass = item.status === 'done' ? 'status-done'
+          : item.status === 'rec' ? 'status-rec' : 'status-free';
 
-              <div class="hotel-action-row">
-                <button type="button" class="btn-primary-action" id="copyHotelAddrBtn">
-                  📋 영문 주소 복사하기
-                </button>
-                <a href="${buildMapsUrl('iQ Hotel Roma Via Firenze 8, 00184 Roma')}" target="_blank" rel="noopener noreferrer" class="btn-secondary-action">
-                  📍 구글 지도 열기
-                </a>
-              </div>
+        const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapQuery)}`;
+
+        html += `
+          <article class="event-card">
+            <div class="event-top">
+              <span class="event-time">${item.time}</span>
+              <span class="status-badge ${statusClass}">${item.statusText}</span>
             </div>
-
-            <h2 class="section-heading">🎫 예약 완료 및 발권 대시보드</h2>
-
-            <div class="res-card">
-              <div class="res-card-header">
-                <span class="res-title">1. 항공편 (핀에어 · Finnair)</span>
-                <span class="badge-status status-confirmed">✅ 예매 완료</span>
-              </div>
-              <div class="res-body">
-                • <strong>가는편:</strong> 12/19(토) 09:55 로마 피우미치노 공항(FCO) 도착<br/>
-                • <strong>오는편:</strong> 12/25(금) 10:40 로마 FCO 출발 (헬싱키 경유 인천행)
-              </div>
+            <h3 class="event-title">${item.title}</h3>
+            <p class="event-desc">${item.desc}</p>
+            ${item.tourRoute ? `<div class="tour-route-box">${item.tourRoute}</div>` : ''}
+            <div class="meta-list">
+              <div class="meta-row"><span class="meta-label">🚇 이동</span><span>${item.transit}</span></div>
+              <div class="meta-row"><span class="meta-label">💶 비용</span><span>${item.cost}</span></div>
             </div>
-
-            <div class="res-card">
-              <div class="res-card-header">
-                <span class="res-title">2. 로마 ⇄ 나폴리 고속열차 (Frecciarossa)</span>
-                <span class="badge-status status-confirmed">✅ 예매 완료</span>
-              </div>
-              <div class="res-body">
-                • <strong>가는편 (12/21 월):</strong> 08:05 Roma Termini 출발 ➡️ 09:18 Napoli Centrale 도착<br/>
-                • <strong>오는편 (12/21 월):</strong> 19:40 Napoli Centrale 출발 ➡️ 20:55 Roma Termini 도착<br/>
-                • <em>준비사항:</em> 모바일 QR 탑승권 캡처본 및 여권 소지
-              </div>
+            <div class="tip-box">💡 ${item.tip}</div>
+            <div class="card-actions">
+              <a class="map-btn" href="${mapUrl}" target="_blank" rel="noopener">📍 구글 지도 열기</a>
             </div>
-
-            <div class="res-card">
-              <div class="res-card-header">
-                <span class="res-title">3. 바티칸 박물관 &amp; 시스티나 성당 투어 (입장권 포함)</span>
-                <span class="badge-status status-confirmed">✅ 예매 완료 (08:30)</span>
-              </div>
-              <div class="res-body">
-                • <strong>일시:</strong> 12/22(화) 오전 <strong>08:30</strong> 타임<br/>
-                • <em>주의사항:</em> 무릎·어깨 가리는 복장 규정 준수 및 전원 실물 여권 지참
-              </div>
-            </div>
-
-            <div class="res-card">
-              <div class="res-card-header">
-                <span class="res-title">4. 콜로세움 · 포로 로마노 · 팔라티노 언덕 통합권</span>
-                <span class="badge-status status-confirmed">✅ 예매 완료 (09:30)</span>
-              </div>
-              <div class="res-body">
-                • <strong>일시:</strong> 12/23(수) 오전 <strong>09:30</strong> 타임 (09:10까지 입구 대기 권장)<br/>
-                • <em>필수사항:</em> <strong>방문자 전원(중학생 포함) 실물 여권 대조 필수</strong>
-              </div>
-            </div>
-
-            <div class="res-card">
-              <div class="res-card-header">
-                <span class="res-title">5. 성탄 이브 디너 레스토랑 (Cenone di Natale)</span>
-                <span class="badge-status status-pending">⏳ 예약 진행 중</span>
-              </div>
-              <div class="res-body">
-                • <strong>일시:</strong> 12/24(목) 저녁 <strong>18:30~</strong> · 숙소 도보 8분 몬티 지구 로컬 레스토랑
-              </div>
-            </div>
-
-            <div class="res-card">
-              <div class="res-card-header">
-                <span class="res-title">6. 권장 / 현장 발권 항목 요약</span>
-                <span class="badge-status status-recommended">📌 현장/사전 권장</span>
-              </div>
-              <div class="res-body">
-                • <strong>카피톨리니 박물관:</strong> 12/24(목) 09:30 입장 권장 (성탄 이브 14:00 조기 마감)<br/>
-                • <strong>판테온:</strong> 12/23(수) 오후 성인 5€×2 (청소년 여권 제시 무료)<br/>
-                • <strong>다빈치 박물관:</strong> 12/20(일) 오후 현장 또는 온라인 예매<br/>
-                • <strong>공항철도 레오나르도 익스프레스:</strong> 편도 14€/인 (역내 키오스크·앱 발권)
-              </div>
-            </div>
-
-            <div class="emergency-box">
-              <h3>🚨 이탈리아 긴급 연락처 &amp; 대중교통 가이드</h3>
-              <ul class="emergency-list">
-                <li><strong>유럽 통합 긴급신고 (경찰·구급·소방):</strong> <a href="tel:112" style="color:var(--accent-terracotta);font-weight:700;">112</a></li>
-                <li><strong>주이탈리아 대한민국 대사관 (로마):</strong> <a href="tel:+3906802461" style="color:var(--accent-terracotta);font-weight:700;">+39 06 802461</a></li>
-                <li><strong>로마 대중교통 Tap &amp; Go:</strong> 버스·지하철 개찰구 노란색 단말기에 비접촉 신용/체크카드(또는 애플/삼성페이)를 태그하면 100분간 1.5€ 자동 결제됩니다. (1인당 카드 1개씩 개별 태그 필수!)</li>
-              </ul>
-            </div>
-          </section>
+          </article>
         `;
-      }
+      });
 
-      function renderStoriesView() {
-        const groups = ['all', ...STORIES_DATA.map(g => g.group)];
-        const filterChipsHtml = groups.map(grp => {
-          const label = grp === 'all' ? '전체 유적지 (12선)' : grp.split(' (')[0];
-          const isActive = activeStoryFilter === grp ? 'active' : '';
-          return `<button type="button" class="story-filter-chip ${isActive}" data-story-group="${grp}">${label}</button>`;
-        }).join('');
+      container.innerHTML = html;
+    }
 
-        const filteredGroups = activeStoryFilter === 'all'
-          ? STORIES_DATA
-          : STORIES_DATA.filter(g => g.group === activeStoryFilter);
-
-        const groupsHtml = filteredGroups.map(group => {
-          const itemsHtml = group.items.map((item, idx) => `
-            <div class="accordion-item ${idx === 0 && activeStoryFilter !== 'all' ? 'open' : ''}">
-              <button type="button" class="accordion-trigger" aria-expanded="false">
-                <div class="accordion-title-wrap">
-                  <span class="accordion-era">${item.era}</span>
-                  <span class="accordion-name">${item.name}</span>
-                </div>
-                <span class="accordion-icon">▼</span>
-              </button>
-              <div class="accordion-content">
-                <div class="story-block">
-                  <span class="story-block-label">📜 역사적 배경과 의의</span>
-                  <p>${item.significance}</p>
-                </div>
-                <div class="story-block">
-                  <span class="story-block-label">👀 놓치지 말아야 할 감상 포인트</span>
-                  <p>${item.highlights}</p>
-                </div>
-                <div class="family-chat-box">
-                  <strong>💬 가족 대화 질문 (중학생 탐구 미션):</strong><br/>
-                  ${item.question}
-                </div>
-              </div>
-            </div>
-          `).join('');
-
-          return `
-            <h3 class="story-group-title">${group.group}</h3>
-            ${itemsHtml}
-          `;
-        }).join('');
-
+    /* Render Bookings */
+    function renderBookings() {
+      const container = document.getElementById('bookingList');
+      container.innerHTML = bookingData.map(b => {
+        const badgeClass = b.status === 'done' ? 'status-done'
+          : b.status === 'rec' ? 'status-rec' : 'status-free';
         return `
-          <section>
-            <h2 class="section-heading">🏛️ 현장에서 읽는 유적지 스토리 &amp; 가족 대화 질문</h2>
-            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:14px;">
-              이동 중 기차·버스 안이나 유적지 입구에서 카드를 눌러 핵심 배경지식과 가족 대화 질문을 함께 나눠보세요.
-            </p>
-            <div class="story-filter-bar">${filterChipsHtml}</div>
-            ${groupsHtml}
-          </section>
+          <div class="booking-item ${b.status === 'cancelled' ? 'cancelled' : ''}">
+            <div class="event-top">
+              <span class="event-time">${b.date}</span>
+              <span class="status-badge ${badgeClass}">${b.statusLabel}</span>
+            </div>
+            <div class="event-title" style="margin-top:4px;">${b.title}</div>
+            <div style="font-size:0.8rem; color:var(--olive); font-weight:600; margin-bottom:6px;">예매처: ${b.platform}</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">${b.note}</div>
+          </div>
         `;
-      }
+      }).join('');
+    }
 
-      function renderPackingView() {
-        let totalCount = 0;
-        let checkedCount = 0;
+    /* Render Stories */
+    function renderStories(themeFilter = 'all') {
+      const container = document.getElementById('storyList');
+      const list = themeFilter === 'all'
+        ? storyData
+        : storyData.filter(s => s.theme === themeFilter);
 
-        PACKING_CATEGORIES.forEach(cat => {
-          cat.items.forEach(item => {
-            totalCount++;
-            if (checkedState[item.id]) checkedCount++;
-          });
-        });
+      container.innerHTML = list.map((s, idx) => `
+        <div class="story-card ${idx === 0 ? 'open' : ''}" onclick="this.classList.toggle('open')">
+          <div class="story-header">
+            <div>
+              <span style="font-size:0.72rem; font-weight:700; color:var(--olive); background:var(--olive-light); padding:2px 8px; border-radius:999px;">${s.day} · ${s.theme}</span>
+              <div style="font-size:0.96rem; font-weight:700; margin-top:5px;">${s.title}</div>
+              <div style="font-size:0.76rem; color:var(--text-light);">${s.sub}</div>
+            </div>
+            <span style="font-size:0.85rem; color:var(--text-light);">▼</span>
+          </div>
+          <div class="story-body" onclick="event.stopPropagation()">
+            <p style="margin-bottom:8px;"><strong>📜 역사적 배경:</strong> ${s.background}</p>
+            <p><strong>👀 놓치지 말아야 할 관전 포인트:</strong> ${s.highlight}</p>
+            <div class="story-q">${s.question}</div>
+          </div>
+        </div>
+      `).join('');
+    }
 
-        const percent = totalCount > 0 ? Math.round((checkedCount / totalCount) * 100) : 0;
+    function filterStories(theme, btn) {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      renderStories(theme);
+    }
 
-        const categoriesHtml = PACKING_CATEGORIES.map(cat => {
-          const itemsHtml = cat.items.map(item => {
+    /* Render Checklist with localStorage */
+    const STORAGE_KEY = 'rome_napoli_2026_checklist_v2';
+    let checkedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+
+    function renderChecklist() {
+      const container = document.getElementById('checklistContainer');
+      container.innerHTML = checklistGroups.map(g => `
+        <div class="check-group">
+          <h3>${g.group}</h3>
+          ${g.items.map(item => {
             const isChecked = !!checkedState[item.id];
             return `
-              <label class="check-item-row ${isChecked ? 'checked' : ''}">
-                <input type="checkbox" data-check-id="${item.id}" ${isChecked ? 'checked' : ''} />
-                <span class="check-item-label">${item.text}</span>
+              <label class="check-row ${isChecked ? 'checked' : ''}">
+                <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleCheck('${item.id}', this.checked)">
+                <div>
+                  <div class="check-title">${item.title}</div>
+                  <div class="check-sub">${item.sub}</div>
+                </div>
               </label>
             `;
-          }).join('');
+          }).join('')}
+        </div>
+      `).join('');
+      updateProgress();
+    }
 
-          return `
-            <div class="checklist-category-card">
-              <h3 class="checklist-cat-title">${cat.category}</h3>
-              ${itemsHtml}
-            </div>
-          `;
-        }).join('');
+    function toggleCheck(id, val) {
+      checkedState[id] = val;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
+      renderChecklist();
+    }
 
-        return `
-          <section>
-            <h2 class="section-heading">🎒 가족 여행 준비물 체크리스트</h2>
-            <div class="progress-card">
-              <div class="progress-header">
-                <span>패킹 완료율 (${checkedCount} / ${totalCount}개 완료)</span>
-                <span style="color:var(--accent-terracotta);">${percent}%</span>
-              </div>
-              <div class="progress-bar-bg">
-                <div class="progress-bar-fill" style="width:${percent}%;"></div>
-              </div>
-              <p style="font-size:0.8rem;color:var(--text-muted);margin-top:8px;">
-                * 체크 상태는 현재 휴대폰 브라우저에 자동 저장됩니다.
-              </p>
-            </div>
+    function updateProgress() {
+      const allIds = checklistGroups.flatMap(g => g.items.map(i => i.id));
+      const doneCount = allIds.filter(id => checkedState[id]).length;
+      const pct = Math.round((doneCount / allIds.length) * 100);
+      document.getElementById('progressText').textContent = `${doneCount} / ${allIds.length} (${pct}%)`;
+      document.getElementById('progressBar').style.width = `${pct}%`;
+    }
 
-            ${categoriesHtml}
-
-            <h2 class="section-heading" style="margin-top:26px;">🧭 로마 · 나폴리 현지 생존 핵심 팁</h2>
-            <div class="survival-tips-grid">
-              <div class="survival-card">
-                <h4>💶 현금 환전은 최소한만 (약 100~150€)</h4>
-                <p>로마와 나폴리의 거의 모든 식당, 카페(1~2€ 에스프레소 포함), 박물관, 대중교통에서 비접촉 카드 결제가 가능합니다. 현금은 재래시장·유료 화장실·비상용으로만 준비하세요.</p>
-              </div>
-              <div class="survival-card">
-                <h4>🛡️ 소매치기 예방 3대 철칙</h4>
-                <p>① 테르미니역·지하철·트레비 분수·나폴리 구시가지에서는 가방을 반드시 앞으로 메기 ② 식당 의자 등받이에 가방 걸지 않기 ③ 말을 걸며 다가오는 잡상인·팔찌 강매 단호히 거절하기.</p>
-              </div>
-              <div class="survival-card">
-                <h4>⛪ 성당 입장 복장 규정</h4>
-                <p>바티칸 성 베드로 대성당과 로마 주요 대성당 입장 시 민소매, 무릎 위로 올라오는 짧은 반바지·미니스커트는 출입이 제한됩니다. 성당 내부에서는 모자도 벗어야 합니다.</p>
-              </div>
-              <div class="survival-card">
-                <h4>🍽️ 이탈리아 식당 에티켓 (Coperto)</h4>
-                <p>식당 영수증에 인당 1.5~3€ 정도 붙는 '코페르토(Coperto)'는 자릿세 및 식전빵 비용으로 정상적인 문화이며, 별도의 미국식 팁(15~20%)을 주지 않아도 됩니다.</p>
-              </div>
-            </div>
-          </section>
-        `;
-      }
-
-      /* ----------------------------------------------------------------------
-         6. MAIN RENDER & EVENT BINDING
-         ---------------------------------------------------------------------- */
-      function renderApp() {
-        const container = document.getElementById('mainContent');
-
-        // Update nav button active states
-        document.querySelectorAll('[data-tab]').forEach(btn => {
-          btn.classList.toggle('active', btn.getAttribute('data-tab') === activeTab);
-        });
-
-        // Render active view
-        if (activeTab === 'reservations') {
-          container.innerHTML = renderReservationsView();
-        } else if (activeTab === 'stories') {
-          container.innerHTML = renderStoriesView();
-        } else if (activeTab === 'packing') {
-          container.innerHTML = renderPackingView();
-        } else {
-          container.innerHTML = renderItineraryView(activeTab);
-        }
-
-        bindDynamicEvents();
-      }
-
-      function bindDynamicEvents() {
-        // Copy hotel address button inside Reservations view
-        const copyHotelBtn = document.getElementById('copyHotelAddrBtn');
-        if (copyHotelBtn) {
-          copyHotelBtn.addEventListener('click', () => {
-            copyTextToClipboard(
-              'Via Firenze 8, 00184 Roma RM, Italy',
-              '📋 호텔 영문 주소가 복사되었습니다!'
-            );
-          });
-        }
-
-        // Story filter chips
-        document.querySelectorAll('[data-story-group]').forEach(chip => {
-          chip.addEventListener('click', () => {
-            activeStoryFilter = chip.getAttribute('data-story-group');
-            renderApp();
-          });
-        });
-
-        // Story accordions
-        document.querySelectorAll('.accordion-trigger').forEach(trigger => {
-          trigger.addEventListener('click', () => {
-            const item = trigger.closest('.accordion-item');
-            const isOpen = item.classList.toggle('open');
-            trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-          });
-        });
-
-        // Packing checkboxes
-        document.querySelectorAll('input[data-check-id]').forEach(checkbox => {
-          checkbox.addEventListener('change', (e) => {
-            const id = e.target.getAttribute('data-check-id');
-            checkedState[id] = e.target.checked;
-            saveChecklistState(checkedState);
-            renderApp();
-          });
-        });
-      }
-
-      // Initialize Navigation Listeners
-      document.addEventListener('DOMContentLoaded', () => {
-        document.querySelectorAll('[data-tab]').forEach(btn => {
-          btn.addEventListener('click', () => {
-            activeTab = btn.getAttribute('data-tab');
-            renderApp();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          });
-        });
-
-        // Quick Hotel Info Pill Button in Header
-        const quickHotelBtn = document.getElementById('quickHotelBtn');
-        if (quickHotelBtn) {
-          quickHotelBtn.addEventListener('click', () => {
-            activeTab = 'reservations';
-            renderApp();
-            copyTextToClipboard(
-              'Via Firenze 8, 00184 Roma RM, Italy',
-              '🏨 iQ Hotel Roma 정보 열림 · 주소 자동 복사됨!'
-            );
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          });
-        }
-
-        // Initial Render
-        renderApp();
+    /* Navigation & Helpers */
+    function switchMode(mode) {
+      document.querySelectorAll('.mode-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.mode === mode);
       });
-    })();
+
+      ['schedule', 'bookings', 'stories', 'checklist'].forEach(sec => {
+        document.getElementById(`sec-${sec}`).classList.toggle('hidden', sec !== mode);
+      });
+
+      document.getElementById('daySubTabs').classList.toggle('hidden', mode !== 'schedule');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterDay(day) {
+      document.querySelectorAll('.day-tab').forEach(t => {
+        t.classList.toggle('active', t.dataset.day === String(day));
+      });
+      renderSchedule(day);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function jumpToHotel() {
+      switchMode('bookings');
+      copyAddress();
+    }
+
+    function copyAddress() {
+      const addr = "Via Firenze 8, 00184 Roma RM, Italy";
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(addr).catch(() => {});
+      }
+      showToast("📋 숙소 영문 주소가 복사되었습니다: Via Firenze 8");
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    // Init
+    renderSchedule('all');
+    renderBookings();
+    renderStories('all');
+    renderChecklist();
   </script>
 </body>
 </html>
